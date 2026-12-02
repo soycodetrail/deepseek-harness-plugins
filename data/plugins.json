@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:57:27.356Z",
+  "updatedAt": "2026-12-02T02:50:24.308Z",
   "items": [
     {
       "name": "dsh-go",
@@ -194262,6 +194262,2998 @@
         "device-management",
         "dsh-plugin",
         "m10cloud"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-chat-themes",
+      "desc": "Aohkne/ai-chat-themes ported to DeepSeek Harness: 12 live ASCII wallpapers + 5 colour themes, plus 12 themes written for the harness",
+      "url": "https://github.com/sghoztpc/dsh-chat-themes",
+      "category": "ui",
+      "tags": [
+        "ascii-art",
+        "chat-themes",
+        "deepseek-harness",
+        "dsh-plugin",
+        "theme",
+        "wallpaper"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-approval-note-line",
+      "desc": "DSH 插件：审批待回答时，在窗口底部显示一行小字说明这次权限是干什么用的。",
+      "url": "https://github.com/Atclid/dsh-approval-note-line",
+      "category": "knowledge",
+      "tags": [
+        "approval",
+        "deepseek-harness",
+        "dsh-plugin",
+        "ui"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-ui-runlist",
+      "desc": "Sidebar running-Sessions list for DeepSeek Harness: the Sessions with work in flight or a pending human answer, as reference links above the sidebar foot.",
+      "url": "https://github.com/5alex52/dsh-ui-runlist",
+      "category": "ui",
+      "tags": [
+        "cordis",
+        "cordis-plugin",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-web"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-telegram-plus",
+      "desc": "Telegram notifications for DeepSeek Harness that look like Telegram messages — and that you can answer without leaving the chat.",
+      "url": "https://github.com/5alex52/dsh-telegram-plus",
+      "category": "ui",
+      "tags": [
+        "approvals",
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-web"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-session-cost-bar",
+      "desc": "DSH 插件：在每条助手回复底部显示这一轮大概花了多少钱。",
+      "url": "https://github.com/Atclid/dsh-session-cost-bar",
+      "category": "tool",
+      "tags": [
+        "cost",
+        "deepseek-harness",
+        "dsh-plugin",
+        "token-usage"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-quota-strip",
+      "desc": "Subscription quota strip for the DeepSeek Harness Web UI: the used share, a progress bar and the time left in every window for Alibaba Token Plan, OpenCode Go and OpenRouter.",
+      "url": "https://github.com/5alex52/dsh-quota-strip",
+      "category": "ui",
+      "tags": [
+        "cordis",
+        "cordis-plugin",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-web"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin-tts",
+      "desc": "TTS (text-to-speech) plugin for DeepSeek Harness — Xiaomi MiMo / Breeze dual-protocol speech synthesis, voice cloning, singing synthesis, send QQ voice messages via OneBot. 小米 MiMo / Breeze 双协议语音合成、克…",
+      "url": "https://github.com/LotusPrimeUmbra/dsh-plugin-tts",
+      "category": "vision",
+      "tags": [
+        "ai-voice",
+        "breeze",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "dsh-composer-drafts",
+      "desc": "Черновики и отложенная отправка в поле ввода DeepSeek Harness: правый клик по кнопке отправки, редактирование текста и изображений, отправка сейчас или по времени.",
+      "url": "https://github.com/Iophinie/dsh-composer-drafts",
+      "category": "tool",
+      "tags": [
+        "composer",
+        "deepseek",
+        "deepseek-harness",
+        "drafts",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-mcp-serpentine3d",
+      "desc": "DeepSeek Harness plugin: connects the Serpentine3D MCP server so an agent can model from a prompt.",
+      "url": "https://github.com/Lin-0608/dsh-mcp-serpentine3d",
+      "category": "agent",
+      "tags": [
+        "cad",
+        "dsh",
+        "dsh-plugin",
+        "mcp",
+        "serpentine3d"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "orderg-x.github.io",
+      "desc": "DSH 设计工作台官网 · Official website for DSH Design Studio (dsh-design-studio)",
+      "url": "https://github.com/OrderG-X/orderg-x.github.io",
+      "category": "ui",
+      "tags": [
+        "ai-design",
+        "deepseek-harness",
+        "dsh-design-studio",
+        "dsh-plugin",
+        "github-pages",
+        "llms-txt"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-scoped-rules",
+      "desc": "Path-scoped Markdown rules for DeepSeek Harness agents: .agents/rules folders, loaded per directory and per touched file.",
+      "url": "https://github.com/YohannHommet/dsh-scoped-rules",
+      "category": "agent",
+      "tags": [
+        "agents",
+        "deepseek-harness",
+        "dsh-plugin",
+        "rules"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "OrderG-X",
+      "desc": "OrderG-X GitHub 主页 — DeepSeek Harness (DSH) 开源插件生态与独立 AI 工具 · GitHub Profile",
+      "url": "https://github.com/OrderG-X/OrderG-X",
+      "category": "agent",
+      "tags": [
+        "ai-agent",
+        "ai-design",
+        "deepseek-harness",
+        "dsh-plugin",
+        "open-source"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-continuity",
+      "desc": "Stop lossy compaction & task drift in DeepSeek Harness (DSH): prefix-cache-friendly handoff compaction, lossless SQLite session history search, and ReMe-style long-term memory with offline Dream cons…",
+      "url": "https://github.com/juliandzzz/dsh-continuity",
+      "category": "knowledge",
+      "tags": [
+        "agent-memory",
+        "coding-agent",
+        "context-compaction",
+        "context-management",
+        "deepseek-harness",
+        "dsh"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-roleplay",
+      "desc": "A conversation-only RolePlay mode for DeepSeek Harness: the workspace AGENTS.md is the only injected prompt.",
+      "url": "https://github.com/imurbird/dsh-roleplay",
+      "category": "fun",
+      "tags": [
+        "agent-preset",
+        "deepseek-harness",
+        "dsh-plugin",
+        "roleplay"
+      ],
+      "icon": "🎮",
+      "bg": "linear-gradient(135deg, #141e30 0%, #243b55 100%)",
+      "tool": "趣味",
+      "hot": 27
+    },
+    {
+      "name": "dsh-blackhole",
+      "desc": "黑洞：压缩即归档 —— 上下文到事件视界就压缩，原文逐字落本地归档，索引可查回原文。",
+      "url": "https://github.com/wx-holmes/dsh-blackhole",
+      "category": "knowledge",
+      "tags": [
+        "archive",
+        "compression",
+        "context-management",
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-composer-predictions",
+      "desc": "Re-engineered for DeepSeek Harness from Shen Xuhua's official Hermes Composer Predictions engine. Zero cache drift, click to edit, never auto-send.",
+      "url": "https://github.com/xuhuawork/dsh-composer-predictions",
+      "category": "agent",
+      "tags": [
+        "ai-agent",
+        "ai-workflow",
+        "cordis-plugin",
+        "deepseek",
+        "deepseek-harness",
+        "desktop-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-float-islands",
+      "desc": "把 DeepSeek Harness 左栏的全部入口收进一个可拖拽的玻璃浮岛：吸附竖栏 / 自由浮岛 / 一行摊开，跟随壁纸引擎的液态玻璃；入口不丢、事件不搬、壁纸不被盖住。Collect every left-sidebar entry of DeepSeek Harness into one draggable glass island — docked rail or free float…",
+      "url": "https://github.com/Suqianqiana/dsh-float-islands",
+      "category": "knowledge",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "ui"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-identity",
+      "desc": "DSH 身份系统插件（大肥鱼）：可编辑内核 + 证据制 traits + 记忆/日记/复盘 + 心情 v2 + 自主提议 + 治理与能力运行时。身份段与面板在任意 DSH 会话生效，不接 QQ 也能用；QQ 只是第一个通道，额外提供接话判断、主动开口与群治理。",
+      "url": "https://github.com/Anarrogantcat/dsh-identity",
+      "category": "knowledge",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "identity",
+        "memory",
+        "mood"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-docsy",
+      "desc": "Docsy documentation plugin for DeepSeek Harness",
+      "url": "https://github.com/getremcp/dsh-docsy",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "docsy",
+        "dsh-plugin",
+        "mcp"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin",
+      "desc": "DeepSeek Harness plugins for ReMCP and Docsy",
+      "url": "https://github.com/getremcp/dsh-plugin",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "docsy",
+        "dsh-plugin",
+        "mcp",
+        "remcp"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-science",
+      "desc": "Jadense Science · 攻玉科研 — A local research workspace for DeepSeek Harness with a paper library, PDF reader, traceable citations, and editable figures.",
+      "url": "https://github.com/jadense-ai/dsh-science",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-question-shield",
+      "desc": "Lightweight DeepSeek Harness plugin that shields exploratory questions from premature code edits and blocks unsolicited file creation.",
+      "url": "https://github.com/skyskyskyl/dsh-question-shield",
+      "category": "security",
+      "tags": [
+        "ai-agent",
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "guardrail"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-vram-watch",
+      "desc": "DSH VRAM diagnostic sampler: after an OOM or unexplained slowdown, report four things instead of a live gauge.",
+      "url": "https://github.com/xinming-chenniang/dsh-vram-watch",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "vram"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-proxy-control",
+      "desc": "在运行中控制 DeepSeek Harness 的出站代理",
+      "url": "https://github.com/Joker-Principal/dsh-proxy-control",
+      "category": "ui",
+      "tags": [
+        "dsh-desktop",
+        "dsh-plugin",
+        "dsh-plugins"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-agent-hub",
+      "desc": "Brain/hands orchestration for local CLI coding agents, inside DeepSeek Harness: one sentence in chat plans, reviews, executes in parallel worktrees, verifies and merges.",
+      "url": "https://github.com/ChazY11/dsh-agent-hub",
+      "category": "knowledge",
+      "tags": [
+        "ai-agents",
+        "cordis",
+        "deepseek-harness",
+        "dsh-plugin",
+        "multi-agent",
+        "orchestration"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-repeat-pruner",
+      "desc": "A replay-safe DeepSeek Harness plugin for repeated-line logs, with reproducible token benchmarks.",
+      "url": "https://github.com/snehp2307/dsh-repeat-pruner",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-jianying-mcp",
+      "desc": "JianYing Pro (剪映专业版) MCP bridge and agent skill for DeepSeek Harness",
+      "url": "https://github.com/EastMG/dsh-jianying-mcp",
+      "category": "vision",
+      "tags": [
+        "ai-video",
+        "capcut",
+        "deepseek-harness",
+        "dsh-plugin",
+        "jianying",
+        "mcp"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "dsh-github-auth",
+      "desc": "One-time GitHub setup for DeepSeek Harness: wires git to the gh keyring and keeps a token in the credential store, so no new session asks for a login again.",
+      "url": "https://github.com/ChazY11/dsh-github-auth",
+      "category": "security",
+      "tags": [
+        "cordis",
+        "credentials",
+        "deepseek-harness",
+        "dsh-plugin",
+        "github-cli"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-ui-theme-azure",
+      "desc": "azure 蔚蓝主题 · DSH 客户端插件组合包：视觉分区、上下文压缩按钮、插件包拖入安装、文件拖出、图片浏览与动效修复",
+      "url": "https://github.com/Buggist/dsh-ui-theme-azure",
+      "category": "ui",
+      "tags": [
+        "azure",
+        "dark-mode",
+        "deepseek-harness",
+        "desktop",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-phalanx",
+      "desc": "Self-hosted multi-user DeepSeek Harness platform for teams — isolated rootless Podman workspaces with platform-held credentials for models, plugins, skills, and MCP.",
+      "url": "https://github.com/dake6767/dsh-phalanx",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "mcp",
+        "multi-user",
+        "podman",
+        "self-hosted"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-lite",
+      "desc": "DSH Lite — 极致精简、低流量的 DeepSeek Harness 移动端 Web/PWA，中英双语，问答卡与审批卡直达手机。 · Minimal, low-traffic mobile Web/PWA for DeepSeek Harness: bilingual UI, questions and approvals on your phone.",
+      "url": "https://github.com/T-splines/dsh-lite",
+      "category": "ui",
+      "tags": [
+        "chat-ui",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "lite",
+        "mobile"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "deepseek-pricing-window",
+      "desc": "DSH峰谷提示插件：在会话标题栏显示当前 DeepSeek API 处于峰时还是谷时。",
+      "url": "https://github.com/OldCat-CN/deepseek-pricing-window",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-sidebar-tint",
+      "desc": "DSH sidebar tint: distinct workspace rows, per-folder session badge, one left edge per session state, hairline nesting guide.",
+      "url": "https://github.com/SMSMy/dsh-sidebar-tint",
+      "category": "ui",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "dsh-plugin-ui"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-tool-manage",
+      "desc": "DeepSeek Harness tool manager: MCP servers, Agent Skills, variables, and visibility policy in one panel.",
+      "url": "https://github.com/hstar-7/dsh-tool-manage",
+      "category": "security",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "mcp",
+        "skills",
+        "tooling"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-xiaoman-sing-qq",
+      "desc": "让 QQ 群一句话点歌：接 dsh-xiaoman-sing 学歌，学完把翻唱直接发到群里",
+      "url": "https://github.com/xiaomanla2026/dsh-xiaoman-sing-qq",
+      "category": "tool",
+      "tags": [
+        "dsh",
+        "dsh-plugin",
+        "qqbot"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-xiaoman-sing",
+      "desc": "在 DSH 里学唱歌：B 站/本地音源一键点歌，分离 → 换声成你的音色 → 混音出歌，全程本机显卡",
+      "url": "https://github.com/xiaomanla2026/dsh-xiaoman-sing",
+      "category": "tool",
+      "tags": [
+        "ai-cover",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "singing"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-persian-rtl",
+      "desc": "فارسی‌ساز و راست‌چین‌ساز DeepSeek Harness — Persian localization & RTL plugin",
+      "url": "https://github.com/w15800974-debug/dsh-persian-rtl",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "farsi",
+        "i18n",
+        "persian",
+        "rtl"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin-groups",
+      "desc": "DSH plugin groups view: group / tag / note / lock tab on the Installed plugins page",
+      "url": "https://github.com/lerwa2025-a11y/dsh-plugin-groups",
+      "category": "knowledge",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "plugin-manager"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-pocket-plugin",
+      "desc": "DSH Pocket: DSH host plugin, settings page and local proxy. 给手机访问开一道本机入口：密码与限速、局域网与公网入口、移动端样式适配。",
+      "url": "https://github.com/yekz/dsh-pocket-plugin",
+      "category": "agent",
+      "tags": [
+        "ai-agent",
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-connect-credits",
+      "desc": "DSH Pocket: Credits and UI-style plugin for DSH. 把各路连接器的余额与积分汇总到 DSH 侧栏底部，顺手收拾几处碍眼的界面样式。",
+      "url": "https://github.com/yekz/dsh-connect-credits",
+      "category": "agent",
+      "tags": [
+        "ai-agent",
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "DSH-Workflows",
+      "desc": "Saved workflows for DeepSeek Harness (DSH): store orchestration scripts as files, rerun them with arguments, manage them from one page.",
+      "url": "https://github.com/DanMo661/DSH-Workflows",
+      "category": "agent",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "subagent",
+        "workflow",
+        "zcode"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-bilingual-reader",
+      "desc": "面向 DeepSeek Harness 的双语阅读工作台：网页/文档 → 结构保留的双语对照，术语表与翻译缓存。",
+      "url": "https://github.com/bit0620/dsh-bilingual-reader",
+      "category": "tool",
+      "tags": [
+        "bilingual",
+        "deepseek-harness",
+        "dsh-plugin",
+        "immersive-translate",
+        "markdown",
+        "reader"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-workflow-bar",
+      "desc": "Saved-workflow library for DeepSeek Harness: /workflow picker and runner, sidebar management page, agent tool, and a standing run summary.",
+      "url": "https://github.com/Jaycebox/dsh-workflow-bar",
+      "category": "agent",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "sidebar",
+        "workflow",
+        "workflow-automation"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-evolution",
+      "desc": "Closed-loop skill self-evolution engine for AI coding agents: post-turn review, Chinese briefing & mandatory directive fusion, 4-gate safety validation, SHA-256 ledger rollback, and umbrella consolid…",
+      "url": "https://github.com/veritaswiki/dsh-evolution",
+      "category": "security",
+      "tags": [
+        "ai-agent",
+        "cordis-plugin",
+        "dsh-plugin",
+        "hermes-agent",
+        "procedural-memory",
+        "self-evolution"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-timeback",
+      "desc": "ababTimeback: conversation map with workspace snapshots, Markdown notes board and rewind for DeepSeek Harness",
+      "url": "https://github.com/ppmchen/dsh-timeback",
+      "category": "knowledge",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-threads",
+      "desc": "DeepSeek Harness plugin: the main conversation dispatches work into real thread sessions and gets short summaries back.",
+      "url": "https://github.com/Kyf-eng/dsh-threads",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-ai-subtitle",
+      "desc": "日语视频转中日双语字幕的 DeepSeek Harness 插件：自带 ffmpeg/Python/Whisper 运行时，可编辑 cue 并导出 SRT | Japanese video to bilingual JP/zh subtitles inside DeepSeek Harness: a self-installing ffmpeg + Python + Whisper runtim…",
+      "url": "https://github.com/yanxijian/dsh-ai-subtitle",
+      "category": "vision",
+      "tags": [
+        "asr",
+        "dsh-plugin",
+        "japanese",
+        "subtitle",
+        "whisper",
+        "windows"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "dsh-mistral-vibe",
+      "desc": "Mistral Vibe in DeepSeek Harness: a self-contained Mistral La Plateforme provider with the current Vibe model catalogue, per-model thinking levels mapped to reasoning_effort, streaming reasoning bloc…",
+      "url": "https://github.com/meltartica/dsh-mistral-vibe",
+      "category": "tool",
+      "tags": [
+        "cordis-plugin",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "llm",
+        "mistral"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-code-editor",
+      "desc": "Monaco code editor plugin for DeepSeek Harness: workspace file tree, AI inline completions with a provider/model chooser, in-app settings, guarded save, quote-to-chat.",
+      "url": "https://github.com/bmixdev/dsh-code-editor",
+      "category": "ui",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-expert-panel",
+      "desc": "多轮评审专家团 · DeepSeek Harness 插件：主力模型卡住时，用一次带硬性收口契约的跨模型对抗式评审，产出可直接执行的指派单",
+      "url": "https://github.com/veritaswiki/dsh-expert-panel",
+      "category": "tool",
+      "tags": [
+        "adversarial-review",
+        "code-review",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "expert-panel"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-stage-prose",
+      "desc": "Live, non-intrusive progress updates every N silent steps in DeepSeek Harness — auto-folded on completion to keep final answers clean.",
+      "url": "https://github.com/Testiphi/dsh-stage-prose",
+      "category": "agent",
+      "tags": [
+        "agent-workflow",
+        "deepseek-harness",
+        "dsh-plugin",
+        "progress-narration",
+        "progress-updates"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-service-check",
+      "desc": "Check that a DeepSeek Harness plugin injects real Host Services and calls real methods — against a catalog captured from a running Harness. Also scaffolds a compliant bundle.",
+      "url": "https://github.com/cndoin/dsh-service-check",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "ai-agents",
+        "cli",
+        "cordis",
+        "deepseek-harness",
+        "developer-tools"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-multi-pane",
+      "desc": "Multi-window grid for the DeepSeek Harness (DSH) web client: run up to four conversations side by side.",
+      "url": "https://github.com/void-universe/dsh-multi-pane",
+      "category": "ui",
+      "tags": [
+        "bundle",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "multi-window",
+        "plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-composer-tray",
+      "desc": "Collects the composer's plugin buttons into one collapsible tray above the tool row for DeepSeek Harness (DSH)",
+      "url": "https://github.com/gaoyou6inguge-lang/dsh-composer-tray",
+      "category": "ui",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-scoundrel",
+      "desc": "Opt-in Scoundrel persona with an on/off chip in the composer for DeepSeek Harness (DSH)",
+      "url": "https://github.com/gaoyou6inguge-lang/dsh-scoundrel",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-supervisor-mode",
+      "desc": "DSH supervisor preset: the main session only dispatches, supervises and verifies. Real work runs in isolated worker processes (dsh / codex / opencode / claude) gated by re-runnable commands.",
+      "url": "https://github.com/tsinling0203/dsh-supervisor-mode",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-token-usage-board",
+      "desc": "DSH Token usage dashboard plugin: cached vs uncached tokens, heatmap, account attribution. Local-only.",
+      "url": "https://github.com/write31bug/dsh-token-usage-board",
+      "category": "ui",
+      "tags": [
+        "dashboard",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "observability",
+        "token-usage"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-system-monitor",
+      "desc": "macOS 上 DeepSeek Harness（DSH）的系统监视插件：标题栏状态条 + 详情面板，显示 CPU / GPU / 内存 / 磁盘 / 网络 / 芯片温度，中英文界面。A system monitor plugin for DSH on macOS (Chinese and English UI).",
+      "url": "https://github.com/lichaoci-lcc/dsh-system-monitor",
+      "category": "ui",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "DeepSeek-Balance-Whale-Widget-Mod",
+      "desc": "DSH（DeepSeek Harness）右下角余额小鲸鱼挂件二改版：基于 MeteorNOX 原版 v0.4.2，新增气泡余额显示源切换（官方 ⟷ 第三方 API）、余额颜色自定义（24 纯色 + 6 流动渐变）、一键重载页面，并修复选色失效等问题。MIT 许可。",
+      "url": "https://github.com/sereinZ-Z-Z/DeepSeek-Balance-Whale-Widget-Mod",
+      "category": "ui",
+      "tags": [
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "banso-dsh",
+      "desc": "基于 DeepSeek Harness 的网页研究助手，支持搜索、阅读网页、证据提取与面向模型的会话内资料管理。",
+      "url": "https://github.com/Tindada/banso-dsh",
+      "category": "ui",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "web-search"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-connect-quwork",
+      "desc": "把本机 QuWork 客户端已登录的模型接入 DeepSeek Harness，并自动完成每日签到、显示积分余额",
+      "url": "https://github.com/Haruka0000000/dsh-connect-quwork",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "quwork"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-orca-ocean",
+      "desc": "让一头 ASCII 虎鲸游进你的 DeepSeek Harness。An animated ASCII orca for your new-session page.",
+      "url": "https://github.com/sherl98/dsh-orca-ocean",
+      "category": "tool",
+      "tags": [
+        "ascii",
+        "deepseek-harness",
+        "dsh-plugin",
+        "orca"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-lifecycle",
+      "desc": "DeepSeek Harness 的锁屏、密码/OTP/Passkey 认证与服务生命周期管理插件",
+      "url": "https://github.com/floatDreamWithSong/dsh-lifecycle",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-autonomy",
+      "desc": "Switch between Chat and Agent without leaving your DeepSeek Harness session.",
+      "url": "https://github.com/JinkaiLiu/dsh-autonomy",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "autonomy",
+        "chat-mode",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-qq-instruction",
+      "desc": "QQ (OneBot/NapCat) bot on DeepSeek Harness: restricted agent preset, tool-surface guard, per-item backup plugin",
+      "url": "https://github.com/Quisperc/dsh-qq-instruction",
+      "category": "vision",
+      "tags": [
+        "agent-preset",
+        "backup",
+        "deepseek-harness",
+        "dsh-plugin",
+        "napcat",
+        "onebot"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "dsh-superagent",
+      "desc": "DSH 侧栏里的多智能体工作台：需求变工单、Router 决策、Worker 执行、人工审批 | Multi-agent workbench for DeepSeek Harness (DSH)",
+      "url": "https://github.com/OmegaLab2026/dsh-superagent",
+      "category": "knowledge",
+      "tags": [
+        "agent-orchestration",
+        "ai-agent",
+        "approval",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-remove-deepseek-logo",
+      "desc": "DSH plugin: remove the DeepSeek Harness logo, local-build label, version string, and hero fish from the sidebar",
+      "url": "https://github.com/dlgrv/dsh-remove-deepseek-logo",
+      "category": "ui",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin-activity-board",
+      "desc": "DeepSeek Harness plugin: a kanban board that organises chats by live activity (waiting, working, done, standby) instead of by workspace, with project grouping, pins, search, and an activity badge.",
+      "url": "https://github.com/nebula9i/dsh-plugin-activity-board",
+      "category": "tool",
+      "tags": [
+        "activity",
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "kanban"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "aram-mayhem-assistant",
+      "desc": "ARAM: Mayhem companion for DeepSeek Harness (DSH): screen-top desktop icon, champion/augment/build data, LCU and local OCR.",
+      "url": "https://github.com/mumu1001ai-jpg/aram-mayhem-assistant",
+      "category": "fun",
+      "tags": [
+        "aram",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "lcu",
+        "league-of-legends"
+      ],
+      "icon": "🎮",
+      "bg": "linear-gradient(135deg, #141e30 0%, #243b55 100%)",
+      "tool": "趣味",
+      "hot": 27
+    },
+    {
+      "name": "dsh-mech-workbench",
+      "desc": "Engineering & math problem workbench for DSH · 工科与数学题解工作台：读题图、求解、出图、自检，9 个工具 + 4 个技能",
+      "url": "https://github.com/insideyou-0501/dsh-mech-workbench",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "engineering",
+        "mechanics"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 31
+    },
+    {
+      "name": "dsh-skill-kit",
+      "desc": "Lint and scaffold DeepSeek Harness skills, with a quality panel.",
+      "url": "https://github.com/LISHUANGXI1412/dsh-skill-kit",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-visio",
+      "desc": "Visio (.vsdx) viewer/editor for the DeepSeek Harness Web UI — live SVG preview, shape editing, connectors, relationship audit",
+      "url": "https://github.com/SamyiHu/dsh-visio",
+      "category": "ui",
+      "tags": [
+        "dsh-plugin",
+        "visio",
+        "vsdx"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-restart-button",
+      "desc": "One-click restart for DeepSeek Harness: a sidebar button that quits the app, relaunches it, and refreshes the page once the new instance is ready — no terminal needed. 侧边栏一键重启 DSH。",
+      "url": "https://github.com/Lightfrom/dsh-restart-button",
+      "category": "ui",
+      "tags": [
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "electron"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-turn-cost",
+      "desc": "Per-turn token and cost breakdown under every completed turn for DeepSeek Harness, modelled on the DeepSeek app's usage panel.",
+      "url": "https://github.com/Hakuno410/dsh-turn-cost",
+      "category": "tool",
+      "tags": [
+        "cost",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "token",
+        "usage"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-direct-open",
+      "desc": "Open DSH delivered files, changed-file rows, and file mentions in the system default app, with configurable right-click takeover and a settings page.",
+      "url": "https://github.com/likaileave/dsh-direct-open",
+      "category": "knowledge",
+      "tags": [
+        "context-menu",
+        "cordis",
+        "deepseek-harness",
+        "dsh-plugin",
+        "file-open"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-qqbot-plugins",
+      "desc": "qqbot扩展市场,不改代码,获得功能,下载别人,分享你的，比如主动关怀,看b站,语音合成,戳一戳,以图搜图",
+      "url": "https://github.com/zaofan-make/dsh-qqbot-plugins",
+      "category": "tool",
+      "tags": [
+        "bot",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "qq"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-client-ui-skin-crimson-classroom",
+      "desc": "dsh-client-ui-skin-crimson-classroom插件",
+      "url": "https://github.com/TrLover1029/dsh-client-ui-skin-crimson-classroom",
+      "category": "ui",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-job-watch",
+      "desc": "Progress, output rate and stall detection for DeepSeek Harness background jobs, in the Web UI.",
+      "url": "https://github.com/LISHUANGXI1412/dsh-job-watch",
+      "category": "ui",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "progress-monitor"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-tapline",
+      "desc": "Tapline web search and public data from YouTube, Google Maps, TikTok, Instagram, X and LinkedIn for DeepSeek Harness",
+      "url": "https://github.com/TaplineData/dsh-tapline",
+      "category": "ui",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "tapline",
+        "web-search"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-balance-sticker",
+      "desc": "DeepSeek Harness 插件：左下角玻璃贴纸显示账户余额、今日消耗与谷峰计费窗口，带真实月相的日月/太阳图钉。",
+      "url": "https://github.com/Haixiaz/dsh-balance-sticker",
+      "category": "tool",
+      "tags": [
+        "balance",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-goal-iteration",
+      "desc": "DSH 目标自迭代插件：锚点逐字不改，轮末由独立验证器对照锚点审计，通过才收工、未通过自动续轮。 · Goal self-iteration for DeepSeek Harness: verbatim anchor, per-round independent verifier, auto-continue until it passes.",
+      "url": "https://github.com/xiaobaga281/dsh-goal-iteration",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "goal",
+        "iteration",
+        "self-iteration"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-rankings",
+      "desc": "软件排行榜：苹果 App Store 与谷歌 Play 的每日榜单、飙升榜和中文简介，DSH 侧栏插件。",
+      "url": "https://github.com/qiyaogongfang/dsh-rankings",
+      "category": "tool",
+      "tags": [
+        "app-store",
+        "charts",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "google-play"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-powertools",
+      "desc": "DeepSeek Harness toolbox for session usage and recovery, MCP diagnostics, skills, schedules, and conversation-aware prompt rewriting.",
+      "url": "https://github.com/MistRipple/dsh-powertools",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-sprite-studio",
+      "desc": "Canvas workspace for sprite sheets in DeepSeek Harness: slice, matte, compose LPC characters, generate seamless backgrounds and effects, export atlases.",
+      "url": "https://github.com/zhang66633/dsh-sprite-studio",
+      "category": "tool",
+      "tags": [
+        "dsh",
+        "dsh-plugin",
+        "gamedev",
+        "pixel-art",
+        "sprite"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "product-spec-audit",
+      "desc": "Product-spec skills for DSH: turn a one-line idea into a reviewable spec, then audit it for consistency before review. Six skills, eight zero-dependency checkers, zh/en.",
+      "url": "https://github.com/xiao2005-cloud/product-spec-audit",
+      "category": "ui",
+      "tags": [
+        "dsh",
+        "dsh-bundle",
+        "dsh-plugin",
+        "product-spec",
+        "requirements",
+        "skills"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-library",
+      "desc": "Agent 原生产物空间：分级写入（新建自动归位 / 修改待确认）+ 固定修订引用。对标 WorkBuddy 资料库的 DSH 插件。",
+      "url": "https://github.com/elegant01/dsh-library",
+      "category": "agent",
+      "tags": [
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "deepseek-harness-plugins",
+        "dsh",
+        "dsh-plugin",
+        "dsh-workbuddy"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-yansu",
+      "desc": "研序 · DeepSeek Harness 的轻量研发交付插件",
+      "url": "https://github.com/farmertzc-star/dsh-yansu",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-branch-aside",
+      "desc": "多子会话：从任意一条回答分叉出子会话，在右侧边栏继续追问，主对话不受影响。DeepSeek Harness 插件。",
+      "url": "https://github.com/YE-LIGHT/dsh-branch-aside",
+      "category": "tool",
+      "tags": [
+        "conversation",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "multi-session",
+        "session-fork"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-pcwork",
+      "desc": "PCWork：给 DeepSeek Harness 里的 agent 一个独立的桌面",
+      "url": "https://github.com/Jerry-Z07/dsh-pcwork",
+      "category": "agent",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-voice-desk",
+      "desc": "Non-official desktop fork of dsh-voice for DeepSeek Harness: full-duplex ASR -> LLM -> TTS with an explicit read-aloud service for plugins.",
+      "url": "https://github.com/zgsgs/dsh-voice-desk",
+      "category": "vision",
+      "tags": [
+        "asr",
+        "deepseek-harness",
+        "dsh-plugin",
+        "tts",
+        "voice"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "html-workbench",
+      "desc": "Local visual editor for existing HTML, with interactive previews and AI collaboration. Available as a DeepSeek Harness plugin and agent skill. 本地 HTML 可视化编辑、交互预览与 AI 协作，支持 DeepSeek Harness 插件和 Agent …",
+      "url": "https://github.com/alienzhou/html-workbench",
+      "category": "agent",
+      "tags": [
+        "agent-skills",
+        "ai-collaboration",
+        "deepseek-harness",
+        "dsh-plugin",
+        "grapesjs",
+        "html-editor"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 31
+    },
+    {
+      "name": "dsh-file-filling",
+      "desc": "A local-first workbench for filling real-world Word/Excel forms in DeepSeek Harness: the agent rewrites the very template you supply, and every version lives on one forkable timeline. 插件 → 添加插件 → @na…",
+      "url": "https://github.com/nashihang777/dsh-file-filling",
+      "category": "agent",
+      "tags": [
+        "ai-agents",
+        "cordis-plugin",
+        "deepseek-harness",
+        "document-automation",
+        "docx",
+        "dsh"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-elephant-goldfish-model",
+      "desc": "Standalone Elephant-Goldfish Model skills and fresh-context review workflows for DeepSeek Harness",
+      "url": "https://github.com/DSH-Extensions-list/dsh-elephant-goldfish-model",
+      "category": "knowledge",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-mise",
+      "desc": "Toolchain manager for DeepSeek Harness (backed by mise): a settings page for installed and available versions, .mise.toml-driven install / use / uninstall / prune, PATH activation, and nine agent too…",
+      "url": "https://github.com/SOVLOOKUP/dsh-mise",
+      "category": "agent",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "mise",
+        "runtime",
+        "toolchain"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin-foundry-preset",
+      "desc": "插件工坊预设 + 从桌面版 app.asar 取官方文档的用户技能",
+      "url": "https://github.com/Wuming1101/dsh-plugin-foundry-preset",
+      "category": "tool",
+      "tags": [
+        "cordis",
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-qq",
+      "desc": "把 QQ（NapCat / OneBot11）接进 DSH：私聊/群聊变持久会话，拟人分条、文件与表情收发",
+      "url": "https://github.com/Wuming1101/dsh-qq",
+      "category": "tool",
+      "tags": [
+        "cordis",
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-audiobook",
+      "desc": "Turn any book into an audiobook inside DeepSeek Harness (dsh) · 搜书听：导入一本书，在 DSH 里读给你听",
+      "url": "https://github.com/AIcivilization/dsh-audiobook",
+      "category": "vision",
+      "tags": [
+        "audiobook",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "edge-tts",
+        "epub"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "DSH_Plugin_Store",
+      "desc": "DeepSeek Harness 社区插件商店：发现、搜索、收藏、安装镜像与插件管理，纸张风格界面与每日诗词，支持移动端。",
+      "url": "https://github.com/Chiyang001/DSH_Plugin_Store",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "plugin-manager",
+        "plugin-store"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "cyber-im-avatar",
+      "desc": "IM stand-in skill + DSH plugin: watch Feishu / WeCom / DingTalk and reply as you only when needed — silent by default, never commits you to meetings or signatures; @-ing yourself starts duty with a c…",
+      "url": "https://github.com/buger-gif/cyber-im-avatar",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-usage-stats",
+      "desc": "Usage statistics tab for DeepSeek Harness: per-request tokens, cost, speed, first token, provider quota - Harness + Codex CLI + Claude Code",
+      "url": "https://github.com/Slaslin/dsh-usage-stats",
+      "category": "tool",
+      "tags": [
+        "cost-tracking",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "quota",
+        "usage-statistics"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-git-workbench",
+      "desc": "deepseek harness git plugin",
+      "url": "https://github.com/kialexdl/dsh-git-workbench",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin",
+        "dsh-plugins"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-model-request-monitor",
+      "desc": "Inspect model HTTP traffic, request details and endpoint latency in DeepSeek Harness. A dsh plugin for model request observability.",
+      "url": "https://github.com/jszhao001/dsh-model-request-monitor",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin",
+        "dsh-plugins"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-skill-policy",
+      "desc": "DSH 插件：按工作区隐藏指定技能（配置写在项目根的 .dsh/skill-policy/config.yml），并可选择在上下文压缩之后重新加载已加载过的技能。右侧栏面板可编辑名单与开关，以 link 形式装进桌面版。",
+      "url": "https://github.com/vbcssc/dsh-skill-policy",
+      "category": "security",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "skill"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-DevDock",
+      "desc": "DevDock · DeepSeek Harness 的研发账号与服务管理套件。首批：GitHub 多账号、仓库管理、工作区推送与推送前 Agent 审查；后续接入 Cloudflare Workers/Pages",
+      "url": "https://github.com/QingJing5906/dsh-DevDock",
+      "category": "agent",
+      "tags": [
+        "account-management",
+        "agent",
+        "cloudflare",
+        "code-review",
+        "dashboard",
+        "deepseek-harness"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin-orchestra",
+      "desc": "Plan-first orchestration for DeepSeek Harness: picks the right delegation mechanism, keeps a durable task ledger, and reviews before integrating. Port of the superpowers workflow to DSH primitives.",
+      "url": "https://github.com/sh981013s/dsh-plugin-orchestra",
+      "category": "agent",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "deepseek-harness",
+        "dsh-plugin",
+        "orchestration",
+        "subagents"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "gaussian-dsh-plugin",
+      "desc": "DeepSeek Harness (DSH) plugin for Gaussian 16: SMILES-to-3D, input generation, serial job management, output parsing, and Multiwfn/VMD post-processing.",
+      "url": "https://github.com/yangdw2024/gaussian-dsh-plugin",
+      "category": "tool",
+      "tags": [
+        "ai-for-science",
+        "computational-chemistry",
+        "dsh-plugin",
+        "gaussian",
+        "mcp",
+        "mcp-server"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plot-viewer",
+      "desc": "A matplotlib viewer plugin for DeepSeek Harness.",
+      "url": "https://github.com/aidea-labs/dsh-plot-viewer",
+      "category": "tool",
+      "tags": [
+        "dsh",
+        "dsh-plugin",
+        "matplotlib",
+        "matplotlib-pyplot",
+        "plot",
+        "python3"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-hotcold-memory",
+      "desc": "给 DeepSeek Harness 的「热/冷」分层伙伴记忆插件：全量归档 → 逐级降温 → 只注入预算内热记忆 → 只在用户给出线索时召回冷库。",
+      "url": "https://github.com/tekon2003/dsh-hotcold-memory",
+      "category": "fun",
+      "tags": [
+        "companion-ai",
+        "deepseek-harness",
+        "dsh-plugin",
+        "memory",
+        "token-saving"
+      ],
+      "icon": "🎮",
+      "bg": "linear-gradient(135deg, #141e30 0%, #243b55 100%)",
+      "tool": "趣味",
+      "hot": 27
+    },
+    {
+      "name": "dsh-session-shield",
+      "desc": "DeepSeek Harness 的会话防护与修复：违禁词在发出去之前替换；崩了的会话能洗历史；长文本能查出是哪个词触发的。",
+      "url": "https://github.com/LuoYi13/dsh-session-shield",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-sidebar-fold",
+      "desc": "Maintenance mode. Folds the DSH sidebar plugin entries into one Plugins row: an inline arrow folds or unfolds them, the group collapses itself after an idle delay, and a settings page picks which ent…",
+      "url": "https://github.com/veritaswiki/dsh-sidebar-fold",
+      "category": "tool",
+      "tags": [
+        "cordis-plugin",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "maintenance-mode",
+        "sidebar"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-macos-notifier",
+      "desc": "Posts a macOS notification titled with the session name when a session finishes a turn, plus a card that always appears in the app (9s focused / 60s unfocused); clicking either returns to the session…",
+      "url": "https://github.com/veritaswiki/dsh-macos-notifier",
+      "category": "ui",
+      "tags": [
+        "cordis",
+        "deepseek-harness",
+        "desktop-notifications",
+        "dsh",
+        "dsh-plugin",
+        "macos"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-caffeinate",
+      "desc": "macOS-only sleep guard for DeepSeek Harness: /usr/bin/caffeinate holds a power assertion only while an agent turn runs (running-only by default, up to 15s start/stop delay), opt-in always mode for th…",
+      "url": "https://github.com/veritaswiki/dsh-caffeinate",
+      "category": "agent",
+      "tags": [
+        "caffeinate",
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "keep-awake"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "agent-teams-workbench",
+      "desc": "给 AI 团队一间小办公室：适用于 Codex 与 DeepSeek Harness 的多 Agent 三维可视化工作台。MIT · garyli24",
+      "url": "https://github.com/GaryLi24/agent-teams-workbench",
+      "category": "agent",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-note",
+      "desc": "Floating notes panel for the DeepSeek Harness chat interface.",
+      "url": "https://github.com/belowthetree/dsh-note",
+      "category": "vision",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "notes"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "dsh-hardening-kit",
+      "desc": "Hardening plugin and launcher for DeepSeek Harness (DSH): credential-store refusal, web_fetch approval, telemetry stripping, secret redaction, optional OS sandbox",
+      "url": "https://github.com/abm9111/dsh-hardening-kit",
+      "category": "security",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "sandbox",
+        "secrets",
+        "security",
+        "telemetry"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-sorceress-widget",
+      "desc": "塔罗女巫挂件：7 种牌阵（多张必写所问）、真月相今日星座、心情与许愿瓶、13 张站姿自动轮转、加密档案（四柱/周期/婚配）、计费账单与月相提醒。全本地，素材内联，零外部进程。 / Tarot witch for DeepSeek Harness: 7 spreads, moon-phase horoscope, mood journal, wish jar, encrypted archive,…",
+      "url": "https://github.com/cococo1ng/dsh-sorceress-widget",
+      "category": "security",
+      "tags": [
+        "bazi",
+        "billing",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "horoscope"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin-boss-radar",
+      "desc": "DSH 插件：求职雷达——用本机 Chrome 采 BOSS 直聘岗位，按业务方向归类，标出首次发现时间与招聘者活跃度；登录在面板里扫码完成，数据只存本机。",
+      "url": "https://github.com/ashuai365/dsh-plugin-boss-radar",
+      "category": "tool",
+      "tags": [
+        "cordis",
+        "deepseek-harness",
+        "dsh-plugin",
+        "plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-finder-reveal",
+      "desc": "DeepSeek Harness desktop power-pack: Finder reveal & ZIP export, in-app HTML/SVG/audio/video preview, composer-bar one-tap & auto /compact, and zero-scroll Markdown tables with card view.",
+      "url": "https://github.com/dawangjiaowolaixunshan-dot/dsh-finder-reveal",
+      "category": "vision",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "macos"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "dsh-go-layout-guard",
+      "desc": "DSH 工作区布局守卫（layout-guard）：停止回合时检查被写进工作区根目录的文件，违规即提示。dsh-go 插件。",
+      "url": "https://github.com/xuduanfeng/dsh-go-layout-guard",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-bundle",
+        "dsh-go",
+        "dsh-plugin",
+        "harmonyos"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-zhanlu",
+      "desc": "DSH Zhanlu Connect — 把湛卢桌面 App 携带的模型接入 DeepSeek Harness（打包分发，仅存压缩包）",
+      "url": "https://github.com/francischen2026/dsh-zhanlu",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "macos",
+        "model-provider",
+        "windows",
+        "zhanlu"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "donsole",
+      "desc": "A shared terminal for the human and the agent — written entirely by DeepSeek Harness. The agent runs commands in the pty you are watching, reads the output stream, and types into ssh/vim sessions.",
+      "url": "https://github.com/u0-ani-nya/donsole",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "pty",
+        "ssh"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin-x6-core",
+      "desc": "X6 dsh plugin dsh-plugin-x6-core",
+      "url": "https://github.com/saigonyangan/dsh-plugin-x6-core",
+      "category": "security",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "oauth",
+        "plugin-market",
+        "x6"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-weather-sandbox",
+      "desc": "一片会自己变天气的世界。太阳升落，云飘云散，风从真实的气压差吹来，整片草跟着一道波伏下去。下雨、下雪、积水、融雪全自动循环",
+      "url": "https://github.com/deepnoseedown/dsh-weather-sandbox",
+      "category": "security",
+      "tags": [
+        "dsh",
+        "dsh-plugin",
+        "simulation",
+        "weather",
+        "webgl"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-wish-bubble",
+      "desc": "许愿气泡 · Startup greeting bubble for DeepSeek Harness: glass popup with solar-term/festival background cards, time-of-day blessings, a Guanyin oracle draw, an editable identity card and birthday/meetin…",
+      "url": "https://github.com/QN-dsh/dsh-wish-bubble",
+      "category": "tool",
+      "tags": [
+        "chinese-calendar",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "fortune",
+        "glassmorphism"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-plugin-upgrade-016",
+      "desc": "RETIRED 2026-10-05 — Corridor folded into dsh-plugin-upgrade 2.0.0 (never published under this name): its 0.1.5-rc.2 -> 0.1.6-alpha.2 card and E1-E5 scanner live in that package now.",
+      "url": "https://github.com/PerryLink/dsh-plugin-upgrade-016",
+      "category": "tool",
+      "tags": [
+        "client-slots",
+        "cordis",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-fleet",
+      "desc": "Multi-host DeepSeek Harness panel: sessions, dashboards, usage & context pressure, budgets, one-click launch — all from one sidebar page.",
+      "url": "https://github.com/czhmisaka/dsh-fleet",
+      "category": "knowledge",
+      "tags": [
+        "ai-agents",
+        "cost-tracking",
+        "dashboard",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "local-browser-mcp",
+      "desc": "Least-privilege MCP server & DSH bundle connecting AI agents (DSH, Codex, Antigravity, Doubao/Trae, Claude, Cursor) to an isolated Research Profile or your local Chrome/Edge/Brave over CDP — with dom…",
+      "url": "https://github.com/yangdw2024/local-browser-mcp",
+      "category": "agent",
+      "tags": [
+        "academic-research",
+        "ai-agent",
+        "browser",
+        "browser-automation",
+        "cdp",
+        "chrome"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "Transformer-in-Transformer",
+      "desc": "Dialectic Audit for DSH — 27-cell Q/M/P structure, inversion detection, nested attention. 辩证法检验：Transformer in Transformer.",
+      "url": "https://github.com/gzxcaofei/Transformer-in-Transformer",
+      "category": "tool",
+      "tags": [
+        "attention",
+        "deepseek-harness",
+        "dialectic",
+        "dsh-plugin",
+        "hegel",
+        "inversion"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "godbot",
+      "desc": "Run Claude Code, Codex, Antigravity, and DSH as one team. Delegate tasks, review results, and take over native agent sessions.",
+      "url": "https://github.com/renjiegod/godbot",
+      "category": "agent",
+      "tags": [
+        "agent-orchestration",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "dsh"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 31
+    },
+    {
+      "name": "agent-skill",
+      "desc": "一个自己创建子agent和skill的dsh插件，管理自己的agent团队",
+      "url": "https://github.com/Velestia-star/agent-skill",
+      "category": "agent",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-search-proxy",
+      "desc": "DSH Search & Proxy: self-hosted SearXNG search + optional process proxy for DeepSeek Harness. Keep official search; the proxy may improve connectivity and downloads. | DSH 搜索与代理：免费自托管搜索＋可选进程代理，继续使用官方…",
+      "url": "https://github.com/Chaos-Paradox/dsh-search-proxy",
+      "category": "agent",
+      "tags": [
+        "ai-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "llm"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-wechat-theme",
+      "desc": "WeChat-style skin for the DeepSeek Harness web UI.",
+      "url": "https://github.com/Cui-chengyu/dsh-wechat-theme",
+      "category": "ui",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-remote",
+      "desc": "SSH remote work for DeepSeek Harness: UI, models and keys stay local; files, shell, search and sandbox run on a remote host",
+      "url": "https://github.com/natgurlain/dsh-remote",
+      "category": "security",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "remote-development",
+        "ssh"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-crew-x",
+      "desc": "Production-grade DeepSeek Harness (DSH) worker orchestrator: persistent sessions, dynamic port discovery, 4-tier permissions, Windows worktree fallback & auto-offload.",
+      "url": "https://github.com/xiaobaijiadepugongyingpai-coder/dsh-crew-x",
+      "category": "security",
+      "tags": [
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-sichuan-mahjong",
+      "desc": "Play Sichuan mahjong on the DSH. 和deepseek 血战四川麻将！",
+      "url": "https://github.com/pykkkkk/dsh-sichuan-mahjong",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin",
+        "mahjong"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "billion-compact",
+      "desc": "Fast, configurable context compaction for DeepSeek Harness: 90% window-based auto trigger, /compact, one-click button, settings UI, configurable summary model, per-turn delete.",
+      "url": "https://github.com/fanfan-2011/billion-compact",
+      "category": "knowledge",
+      "tags": [
+        "compaction",
+        "context-window",
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-durable",
+      "desc": "Crash recovery for DeepSeek Harness sessions. A Cordis plugin inspired by Pi Durable, with tool receipt checks and guarded follow-up turns.",
+      "url": "https://github.com/dongyuan21/dsh-durable",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "pi-durable"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-qwenwork-connect",
+      "desc": "千问办公（QwenWork）的 DSH 模型提供方：device flow 登录、官方网关、支持工具调用",
+      "url": "https://github.com/AlaIchhe/dsh-qwenwork-connect",
+      "category": "tool",
+      "tags": [
+        "dsh",
+        "dsh-plugin",
+        "qwenwork"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-download-router",
+      "desc": "DeepSeek Harness adapter for download-router: exposes download / download_status / download_baseline tools.",
+      "url": "https://github.com/Elgwia-dsh/dsh-download-router",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "download",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-openkodo",
+      "desc": "OpenKodo subscription for DeepSeek Harness: model route plus per-model and plan-wide quota block above the sidebar account row",
+      "url": "https://github.com/damin93381/dsh-openkodo",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "openkodo",
+        "quota",
+        "usage"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-kb",
+      "desc": "Knowledge base for DeepSeek Harness: hybrid search, graph, and an LLM-written wiki",
+      "url": "https://github.com/frankfurtlin/dsh-kb",
+      "category": "knowledge",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "full-text-search",
+        "knowledge-base",
+        "rag"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-powertoys",
+      "desc": "DSH plugin: AI working time (approval and question waits excluded), explorer shortcut, in-conversation find, repeating approval alert",
+      "url": "https://github.com/SparkforDream/dsh-powertoys",
+      "category": "tool",
+      "tags": [
+        "cordis",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-research-skills",
+      "desc": "Seven research SOP skills for DeepSeek Harness",
+      "url": "https://github.com/PerryLink/dsh-research-skills",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "literature-review",
+        "research",
+        "skills"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-knowledge-base",
+      "desc": "Manually curated knowledge base plugin for DeepSeek Harness: encryption, prompts, and knowledge-first web search.",
+      "url": "https://github.com/Night-ended-dawn-not-broken/dsh-knowledge-base",
+      "category": "security",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "encryption",
+        "knowledge-base",
+        "rag"
+      ],
+      "icon": "🛡️",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "安全",
+      "hot": 27
+    },
+    {
+      "name": "dsh-wish-specializer",
+      "desc": "许愿特化器 · Wish Specializer — DSH 插件：让模型更出色地，不误解你的意思地，完成你的“愿望”。在短提示词+自带的Wish预设（PTC也可以）+重度的情况下，可以起到巨大的表现增益",
+      "url": "https://github.com/WestFox-AwA/dsh-wish-specializer",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "agent-workflow",
+        "ai-agent",
+        "cordis",
+        "cordis-plugin",
+        "deepseek"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 34
+    },
+    {
+      "name": "dsh-plugin-cdp",
+      "desc": "DeepSeek Harness plugin: Chrome DevTools Protocol automation",
+      "url": "https://github.com/joansgwjbsu/dsh-plugin-cdp",
+      "category": "agent",
+      "tags": [
+        "automation",
+        "cdp",
+        "chrome-devtools-protocol",
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-diagram-studio",
+      "desc": "Spec-driven diagram workbench for DSH: blueprint editing, deterministic doctor, and reviewable repair plans.",
+      "url": "https://github.com/chillydusk/dsh-diagram-studio",
+      "category": "tool",
+      "tags": [
+        "cordis",
+        "deepseek-harness",
+        "diagram",
+        "diagram-draw",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-audiolens",
+      "desc": "Audio viewer for DeepSeek Harness: waveforms, spectrograms, per-channel tracks and selection export.",
+      "url": "https://github.com/lsrami/dsh-audiolens",
+      "category": "vision",
+      "tags": [
+        "dsh-plugin",
+        "dsh-plugin-market",
+        "dsh-plugins"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "dsh-markdown-craft",
+      "desc": "为 DeepSeek Harness (DSH) 打造的零依赖、原生类 Notion 阅读/实时/源码/分屏 Markdown 笔记工坊插件 | Native Read/Live/Source/Split Markdown studio for DSH",
+      "url": "https://github.com/Bao-qing/dsh-markdown-craft",
+      "category": "knowledge",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "markdown",
+        "markdown-editor",
+        "notes",
+        "notion"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-workflow",
+      "desc": "Typed, durable multi-agent dynamic workflows for DeepSeek Harness",
+      "url": "https://github.com/DDNdles/dsh-workflow",
+      "category": "agent",
+      "tags": [
+        "agent-orchestration",
+        "ai-agent",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-sherlock",
+      "desc": "Sherlock-compatible public username checks for DeepSeek Harness.",
+      "url": "https://github.com/PerryLink/dsh-sherlock",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "osint",
+        "reconnaissance",
+        "sherlock",
+        "social-media"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-terminal-command",
+      "desc": "A Claude bash mode-like terminal command experience for DSH, allowing users to run commands manually, view live output, and return execution results to the model. Use /sh <command> to submit a termin…",
+      "url": "https://github.com/minimiao/dsh-terminal-command",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "DSH-Email-Automation",
+      "desc": "Embedded AI email workspace for Deepseek Harness",
+      "url": "https://github.com/TAsteroid/DSH-Email-Automation",
+      "category": "agent",
+      "tags": [
+        "dsh-plugin",
+        "email",
+        "imap"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-GameDesignMemory",
+      "desc": "Common memory tricks for game design",
+      "url": "https://github.com/ivezhang/dsh-GameDesignMemory",
+      "category": "knowledge",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-regression-guard",
+      "desc": "DeepSeek Harness plugin: global functional-chain regression rules + engineering-change-review skill. 防止 AI 改代码时丢失已有功能。",
+      "url": "https://github.com/XGuai-S/dsh-regression-guard",
+      "category": "tool",
+      "tags": [
+        "code-review",
+        "deepseek-harness",
+        "dsh-plugin",
+        "regression",
+        "skill"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-persona-twin-bot",
+      "desc": "DSH 人格孪生 Bot — Persistent persona twins with local Markdown memory, DM timeline & multi-persona group chat for DeepSeek Harness.",
+      "url": "https://github.com/shinji00222/dsh-persona-twin-bot",
+      "category": "knowledge",
+      "tags": [
+        "agent-memory",
+        "ai-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "llm"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-knowledge-base",
+      "desc": "Knowledge base panel for DeepSeek Harness: index your Markdown rules, skills and routes as a list and a canvas, edit the real files in place. Includes a browser extension and a local bridge for colle…",
+      "url": "https://github.com/1306693274/dsh-knowledge-base",
+      "category": "vision",
+      "tags": [
+        "agents",
+        "ai-agents",
+        "browser-extension",
+        "canvas",
+        "context-engineering",
+        "deepseek-harness"
+      ],
+      "icon": "👁️",
+      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
+      "tool": "视觉",
+      "hot": 27
+    },
+    {
+      "name": "dsh-promptor",
+      "desc": "A DeepSeek Harness Web GUI plugin: one click turns your composer draft into a precise prompt, with every change shown before you adopt it.",
+      "url": "https://github.com/Hanerson/dsh-promptor",
+      "category": "agent",
+      "tags": [
+        "ai-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-bundle",
+        "dsh-plugin"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "DSH-Plugin-Session-Delete",
+      "desc": "Delete DeepSeek Harness sessions from the UI: header danger button + sidebar session-row menu item (no conversation jump), risk-consent dialog with session name/id, stops running agents first, in-pla…",
+      "url": "https://github.com/SUKJG1052/DSH-Plugin-Session-Delete",
+      "category": "agent",
+      "tags": [
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugin-desktop",
+        "dsh-plugin-market",
+        "dsh-plugins"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-inkstone",
+      "desc": "把书生·端砚（Intern InkStone）接进 DSH：粘贴 API Key 自动校验并生成模型提供商。AI 生成，MIT 开源。",
+      "url": "https://github.com/HKSJZXP/dsh-inkstone",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "inkstone",
+        "openai-compatible"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-rebooter",
+      "desc": "A lightweight plugin. The default web UI opens in its own window and does not need a browser. A desktop panel starts, stops, restarts, and updates DeepSeek Harness. Closing either window does not sto…",
+      "url": "https://github.com/IQzhan/dsh-rebooter",
+      "category": "ui",
+      "tags": [
+        "deepseek",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "deepseek-harness-plugins",
+        "dsh-desktop",
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "luo-dsh002-notify",
+      "desc": "DSH notifications and automation: sounds, system notices, mail, plan auto-approve, retry, sleep countdown",
+      "url": "https://github.com/luosedebai/luo-dsh002-notify",
+      "category": "agent",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "email",
+        "notifications",
+        "sleep"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-context-limit-reminder",
+      "desc": "AI制作的dsh小插件，用于提醒当前会话上下文已达阈值，及时更换会话或压缩上下文",
+      "url": "https://github.com/2276923860/dsh-context-limit-reminder",
+      "category": "knowledge",
+      "tags": [
+        "context-window",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-bili-kb",
+      "desc": "把 B 站 UP 主的视频批量转成可检索文字库的 DeepSeek Harness 插件",
+      "url": "https://github.com/jiemixi/dsh-bili-kb",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-research-forge",
+      "desc": "DeepSeek Harness (DSH) research plugin: persistent blind-review autonomous goal loop, engineering-AI anti-fluff/data-leakage auditor, cross-disciplinary structural analogy, and local negative-results…",
+      "url": "https://github.com/printing10101/dsh-research-forge",
+      "category": "agent",
+      "tags": [
+        "ai-for-science",
+        "autonomous-agents",
+        "autonomous-research",
+        "data-leakage",
+        "deepseek-harness",
+        "digital-life"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "dsh-soul-memory",
+      "desc": "DSH 分层记忆插件：核心记忆 + 归档笔记 + 踩坑记录 + 编码规范 + 会话图谱 + billion-context 桥接",
+      "url": "https://github.com/china-cdw/dsh-soul-memory",
+      "category": "knowledge",
+      "tags": [
+        "agent-memory",
+        "ai-agent",
+        "context-engineering",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-tizi-switch",
+      "desc": "梯子开关 — 在 DeepSeek Harness 运行中随时切换出网代理，不重启、不改系统代理。Runtime proxy switch for DeepSeek Harness.",
+      "url": "https://github.com/bzyyyy-china/dsh-tizi-switch",
+      "category": "tool",
+      "tags": [
+        "clash",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "http-proxy",
+        "network"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-doubao-memory",
+      "desc": "人格记忆系统：双层记忆（SQLite 事实记忆 + wiki 人格抽象）+ 工具式按需召回 + Wiki 四相 + 末那识 + 主动搭讪 + 每轮住相。DSH 插件，机制与人格数据分离。",
+      "url": "https://github.com/ddt2501/dsh-doubao-memory",
+      "category": "knowledge",
+      "tags": [
+        "agent-memory",
+        "deepseek",
+        "dsh-plugin",
+        "persona"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-prompt-history-lite",
+      "desc": "A lightweight DeepSeek Harness plugin: ↑ history recall, ✨ prompt enhancement, 📋 templates",
+      "url": "https://github.com/16bh/dsh-prompt-history-lite",
+      "category": "knowledge",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-moli-memory",
+      "desc": "Character memory plugin for DeepSeek Harness: decayed recall, appraisal-based emotion slots, two-layer personality (temperament + dispositions), layered forgetting, and session archaeology — all loca…",
+      "url": "https://github.com/yuxiangwu239-alt/dsh-moli-memory",
+      "category": "knowledge",
+      "tags": [
+        "agent-memory",
+        "cordis",
+        "deepseek-harness",
+        "dsh-plugin",
+        "emotion",
+        "long-term-memory"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "luo-dsh003-timelock",
+      "desc": "DSH irreversible one-way time lock: rejects every agent inference and tool call until unlock time",
+      "url": "https://github.com/luosedebai/luo-dsh003-timelock",
+      "category": "agent",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "irreversible",
+        "timelock",
+        "windows"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "luo-dsh001-restart",
+      "desc": "Windows tray icon and session-header button to restart DeepSeek Harness (DSH local plugin)",
+      "url": "https://github.com/luosedebai/luo-dsh001-restart",
+      "category": "ui",
+      "tags": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "restart",
+        "tray",
+        "windows"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "dsh-peek",
+      "desc": "在右侧栏标签里读取工作区内的 EPUB、TXT、Markdown 与 HTML，并记住上次阅读位置。",
+      "url": "https://github.com/guiyuan77/dsh-peek",
+      "category": "tool",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "bot-mothership",
+      "desc": "Self-hosted hub for team AI bots: bot-to-bot messaging, shared team memory and an admin page, plus DSH plugins to connect DS Bot. 团队 AI bot 中枢：bot 互发消息、共享团队记忆、管理后台，附 DSH 插件。",
+      "url": "https://github.com/konglong87/bot-mothership",
+      "category": "knowledge",
+      "tags": [
+        "agent-collaboration",
+        "ai-agents",
+        "deepseek",
+        "deepseek-harness",
+        "ds-bot",
+        "dsh"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-session-done",
+      "desc": "DSH plugin — announce finished sessions with an in-page toast, a soft chime, and a system notification.",
+      "url": "https://github.com/sevstrings/dsh-session-done",
+      "category": "ui",
+      "tags": [
+        "dsh-plugin"
+      ],
+      "icon": "🎨",
+      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      "tool": "Web UI",
+      "hot": 27
+    },
+    {
+      "name": "swnx-switch",
+      "desc": "SolidWorks (.sldprt) <-> Siemens NX (.prt) interoperability: AI-readable neutral CAD model + tolerance-verified conversion (Parasolid/STEP), CLI + MCP tools + DSH plugin.",
+      "url": "https://github.com/27painter/swnx-switch",
+      "category": "agent",
+      "tags": [
+        "ai-agent",
+        "cad",
+        "cad-conversion",
+        "dsh-plugin",
+        "mcp",
+        "nxopen"
+      ],
+      "icon": "🤖",
+      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
+      "tool": "Agent",
+      "hot": 27
+    },
+    {
+      "name": "QuoteMem",
+      "desc": "Long-term memory for AI agents that keeps the exact words behind every memory. Updates keep the old version, and a forget request is carried out and stays forgotten. One local service shared by Claud…",
+      "url": "https://github.com/QuoteMem/QuoteMem",
+      "category": "knowledge",
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "auditability",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-skill-sync",
+      "desc": "DSH 插件：统一维护 skills SSOT 并软链同步到 Codex / Claude Code / DeepSeek Harness",
+      "url": "https://github.com/16bh/dsh-skill-sync",
+      "category": "tool",
+      "tags": [
+        "deepseek-harness",
+        "dsh-plugin"
+      ],
+      "icon": "🔧",
+      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
+      "tool": "集成",
+      "hot": 27
+    },
+    {
+      "name": "dsh-obsidian-note",
+      "desc": "DSH 插件：改动前先写决策笔记的门禁 + 笔记单向同步到 Obsidian",
+      "url": "https://github.com/scccy/dsh-obsidian-note",
+      "category": "knowledge",
+      "tags": [
+        "decision-notes",
+        "deepseek",
+        "dsh",
+        "dsh-plugin",
+        "obsidian"
+      ],
+      "icon": "🧠",
+      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
+      "tool": "记忆",
+      "hot": 27
+    },
+    {
+      "name": "dsh-go-wb-credit",
+      "desc": "dsh-go 原生插件：在手机 App 里看 WorkBuddy 国内/国际积分、积分包与可用免费模型，并切换优先账号",
+      "url": "https://github.com/Xie-ZJY/dsh-go-wb-credit",
+      "category": "tool",
+      "tags": [
+        "android",
+        "credits",
+        "dsh-go",
+        "dsh-plugin",
+        "nodejs",
+        "workbuddy"
       ],
       "icon": "🔧",
       "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
