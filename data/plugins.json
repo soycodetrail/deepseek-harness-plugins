@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:30:08.660Z",
+  "updatedAt": "2026-12-12T16:39:20.014Z",
   "items": [
     {
       "name": "dsh-go",
@@ -13264,21 +13264,6 @@
         "安全",
         "加载",
         "评测"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #283048 0%, #859398 100%)",
-      "tool": "安全",
-      "hot": 27
-    },
-    {
-      "name": "dsh-runtime-xray",
-      "desc": "DeepSeek Harness 只读运行时 X-Ray 透视工具。",
-      "url": "https://github.com/hollis-openlab/dsh-runtime-xray",
-      "category": "security",
-      "tags": [
-        "安全",
-        "运行时",
-        "透视"
       ],
       "icon": "",
       "bg": "linear-gradient(135deg, #283048 0%, #859398 100%)",
@@ -38194,24 +38179,6 @@
       "hot": 31
     },
     {
-      "name": "dsh-xray",
-      "desc": "X-ray for DeepSeek Harness plugins: declared capabilities vs actual behavior. Registry + static scanner + badges.",
-      "url": "https://github.com/unStone/dsh-xray",
-      "category": "security",
-      "tags": [
-        "agent-security",
-        "ai-agents",
-        "ai-security",
-        "capability-analysis",
-        "cordis",
-        "deepseek-harness"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "安全",
-      "hot": 27
-    },
-    {
       "name": "dsh-ajw",
       "desc": "DS安甲网 (ds.ajw.cn) · 为你的 DeepSeek Harness 机器人 安装上所需功能的装甲吧 — 每日聚合 DeepSeek Harness / DSH 插件生态开源项目",
       "url": "https://github.com/rsagacom/dsh-ajw",
@@ -50241,24 +50208,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       "tool": "Web UI",
-      "hot": 27
-    },
-    {
-      "name": "dsh-xray",
-      "desc": "X-ray for your DeepSeek Harness: context-tax attribution, entry inspection, dependency cascades",
-      "url": "https://github.com/alloevil/dsh-xray",
-      "category": "knowledge",
-      "tags": [
-        "agent-tools",
-        "context-engineering",
-        "cordis",
-        "deepseek-harness",
-        "developer-tools",
-        "diagnostics"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
-      "tool": "记忆",
       "hot": 27
     },
     {
@@ -88878,24 +88827,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
       "tool": "Agent",
-      "hot": 27
-    },
-    {
-      "name": "dsh-egress-router",
-      "desc": "On-demand egress routing plugin for DeepSeek Harness: import vless/vmess/trojan/ss nodes, route only blocked traffic (GitHub, pip, npm) through them, fall back automatically, never auto-delete nodes.…",
-      "url": "https://github.com/gswenxue/dsh-egress-router",
-      "category": "collab",
-      "tags": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "egress",
-        "github",
-        "proxy"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
       "hot": 27
     },
     {
@@ -197028,23 +196959,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       "tool": "Web UI",
-      "hot": 27
-    },
-    {
-      "name": "DSH-2Xray",
-      "desc": "DSH-2Xray: xray-core supervisor + in-process traffic takeover for DSH",
-      "url": "https://github.com/TwinsEarth/DSH-2Xray",
-      "category": "browser",
-      "tags": [
-        "chrome-extension",
-        "dsh-plugin",
-        "proxy",
-        "vless",
-        "xray"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
       "hot": 27
     },
     {

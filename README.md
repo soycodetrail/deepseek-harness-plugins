@@ -1,7 +1,7 @@
 # DeepSeek Harness 插件库
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-13639-2563eb)](https://soycodetrail.github.io/deepseek-harness-plugins/)
+[![Items](https://img.shields.io/badge/items-13634-2563eb)](https://soycodetrail.github.io/deepseek-harness-plugins/)
 [![Categories](https://img.shields.io/badge/categories-18-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/deepseek-harness-plugins/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 16:30:08 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 16:39:20 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,7 +24,7 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（13639 个精选条目 / 18 个分类）
+## 内容导航（13634 个精选条目 / 18 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/deepseek-harness-plugins/)中按关键字与标签即时筛选。
 
@@ -33,17 +33,17 @@
 - [工作流与自动化](#cat-工作流与自动化)（616）
 - [开发者工具与代码](#cat-开发者工具与代码)（2420）
 - [数据库与存储](#cat-数据库与存储)（194）
-- [网页抓取与浏览器](#cat-网页抓取与浏览器)（780）
+- [网页抓取与浏览器](#cat-网页抓取与浏览器)（779）
 - [搜索与资讯](#cat-搜索与资讯)（730）
-- [记忆与知识库（RAG）](#cat-记忆与知识库-rag)（495）
+- [记忆与知识库（RAG）](#cat-记忆与知识库-rag)（494）
 - [文档与办公效率](#cat-文档与办公效率)（932）
-- [通讯与协作](#cat-通讯与协作)（1088）
+- [通讯与协作](#cat-通讯与协作)（1087）
 - [UI 组件与界面](#cat-ui-组件与界面)（1625）
 - [主题、布局与动效](#cat-主题-布局与动效)（506）
 - [图像与视觉生成](#cat-图像与视觉生成)（459）
 - [音视频与语音](#cat-音视频与语音)（332）
 - [金融、商业与数据](#cat-金融-商业与数据)（60）
-- [安全与权限审计](#cat-安全与权限审计)（534）
+- [安全与权限审计](#cat-安全与权限审计)（532）
 - [监控、日志与运维](#cat-监控-日志与运维)（674）
 - [趣味、游戏与社区](#cat-趣味-游戏与社区)（222）
 
@@ -10480,7 +10480,7 @@
 
 <a id="cat-网页抓取与浏览器" name="cat-网页抓取与浏览器"></a>
 
-### 网页抓取与浏览器（780）
+### 网页抓取与浏览器（779）
 
 - [open-design](https://github.com/nexu-io/open-design) — Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. Local-first desktop app. Your coding agent becomes the design engine: prototypes, landing pages, dashboards, slides, images & video — real files, HTML/PDF/PPTX/MP4 export. Claude Code / Codex / Cursor / DeepSeek Harness / OpenCode & 20+ CLIs via BYOK.  
   标签：agent-skills / ai-design / byok / claude-code-for-design
@@ -10686,8 +10686,6 @@
   标签：browser-extension / chrome-extension / deepseek-harness / dsh-plugin / firefox-extension
 - [ds-superbot](https://github.com/Wjl1224734792/ds-superbot) — Multi-role engineering team for DeepSeek Harness: dispatch-time role charters, plan gate, QA, browser acceptance, review, and a right-sidebar team panel.  
   标签：ai-agents / deepseek-harness / dsh / dsh-plugin / engineering-team
-- [DSH-2Xray](https://github.com/TwinsEarth/DSH-2Xray) — DSH-2Xray: xray-core supervisor + in-process traffic takeover for DSH  
-  标签：chrome-extension / dsh-plugin / proxy / vless / xray
 - [dsh-360-browser](https://github.com/13286793372/dsh-360-browser) — DSH plugin: browser tools for 360 Chrome X and 360 Secure Browser over CDP  
   标签：360 / browser / browser-automation / cdp / deepseek-harness
 - [dsh-9router-web-search](https://github.com/lordraiden/dsh-9router-web-search) — DSH plugin: 9router-backed web search and web fetch providers  
@@ -13510,7 +13508,7 @@
 
 <a id="cat-记忆与知识库-rag" name="cat-记忆与知识库-rag"></a>
 
-### 记忆与知识库（RAG）（495）
+### 记忆与知识库（RAG）（494）
 
 - [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) — Harness engineering beginner tutorial, from 0 to 1  
   标签：agent / agentic / agentic-ai / ai / ai-agent
@@ -14382,8 +14380,6 @@
   标签：deepseek-harness / dsh-plugin / wsl
 - [dsh-wsl-wslconfig](https://github.com/173787247/dsh-wsl-wslconfig) — Read-only advice for .wslconfig memory/mirrored networking.  
   标签：deepseek-harness / dsh-plugin / wsl
-- [dsh-xray](https://github.com/alloevil/dsh-xray) — X-ray for your DeepSeek Harness: context-tax attribution, entry inspection, dependency cascades  
-  标签：agent-tools / context-engineering / cordis / deepseek-harness / developer-tools
 - [dsh-zsxq](https://github.com/zhengjy01/dsh-zsxq) — Knowledge Planet (zsxq) integration for DeepSeek Harness  
   标签：deepseek-harness / dsh / dsh-plugin
 - [dsh-zsxq-digest](https://github.com/DongKaiqiang1992/dsh-zsxq-digest) — 云知识 · 在 DeepSeek Harness 中汇总知识星球帖子，优先从所选腾讯 IMA 知识库读取附件。  
@@ -16374,7 +16370,7 @@
 
 <a id="cat-通讯与协作" name="cat-通讯与协作"></a>
 
-### 通讯与协作（1088）
+### 通讯与协作（1087）
 
 - [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) — Enterprise-grade, local-first Agent Workbench for people and agent teams. A unified multi-engine workspace for Codex Harness, DeepSeek Harness, and OpenCode, with unified plugins and Skills, multi-agent projects and tasks, and editable code, documents, presentations, design, and video.  
   标签：Enterprise-grade / local-first / Agent 与自动化
@@ -17146,8 +17142,6 @@
   标签：dynamic / GIF / dsh / 工具与连接
 - [dsh-edit-in-place](https://github.com/instak1ll/dsh-edit-in-place) — Edit sent messages in DeepSeek Harness: press the pencil, rewrite in place, and the corrected text continues in a new branch while the original conversation stays untouched.  
   标签：ai-chatbot / chat-ui / conversation-branching / cordis-plugin / deepseek-harness
-- [dsh-egress-router](https://github.com/gswenxue/dsh-egress-router) — On-demand egress routing plugin for DeepSeek Harness: import vless/vmess/trojan/ss nodes, route only blocked traffic (GitHub, pip, npm) through them, fall back automatically, never auto-delete nodes.…  
-  标签：deepseek-harness / dsh / dsh-plugin / egress / github
 - [dsh-enhanced-plugins](https://github.com/sky-unicorn/dsh-enhanced-plugins) — DeepSeek Harness（DSH）一站式增强套件，基于公开插件扩展点构建，无需修改 DSH Core。提供 Windows Launcher、桌面通知与动态桌宠、Plugin Community、MCP Server Manager、模型输入类型配置、最后一条消息编辑与重新生成，以及 Claude Code / Codex Subagents 实时控制。所有功能均可独立安装，支持全量部署…  
   标签：deepseek / deepseek-harness / dsh / dsh-plugin / dsh-plugins
 - [dsh-enter-newline](https://github.com/KunKun24/dsh-enter-newline) — DSH 插件：按 Enter 只换行、不发送 | Enter inserts a newline instead of sending in the Harness composer.  
@@ -24544,7 +24538,7 @@
 
 <a id="cat-安全与权限审计" name="cat-安全与权限审计"></a>
 
-### 安全与权限审计（534）
+### 安全与权限审计（532）
 
 - [openguardrails](https://github.com/openguardrails/openguardrails) — AI Agent 安全与安保的中立协议，及对各厂商排名的中立基准。  
   标签：安全 / 协议
@@ -25272,8 +25266,6 @@
   标签：cordis / deepseek-harness / dsh-plugin / omp / plugin
 - [dsh-runtime-tuning](https://github.com/herenfor/dsh-runtime-tuning) — DeepSeek Harness 主程序内部的调优插件：工具执行、文件工具、沙箱与凭据保护、聊天界面的修复和优化，每项用真实会话数据验证。  
   标签：agent-runtime / deepseek-harness / developer-tools / dsh-plugin / llm-agents
-- [dsh-runtime-xray](https://github.com/hollis-openlab/dsh-runtime-xray) — DeepSeek Harness 只读运行时 X-Ray 透视工具。  
-  标签：安全 / 运行时 / 透视
 - [dsh-safe-gate](https://github.com/quan-v/dsh-safe-gate) — dsh 装前守门:OSV 供应链扫描 + 插件契约检查。（通过agent制作） Pre-flight safety gate for dsh plugins/MCP.(AI-agent-generated)  
   标签：dsh / dsh-plugin / safe
 - [dsh-safe-tool](https://github.com/GoshawkGGGG/dsh-safe-tool) — DeepSeek Harness 的 AI 工具审批插件，使用AI审核AGENT调用工具的合规性并决定是否执行，审核标准可定制。  
@@ -25486,8 +25478,6 @@
   标签：camera / dsh-plugin / miio / privacy / smart-home
 - [dsh-xiaoyi](https://github.com/HangZhouXi/dsh-xiaoyi) — Turn your phone's Huawei XiaoYi into a remote control for the DSH agent on your own PC. DSH (DeepSeek Harness) host plugin for XiaoYi OpenClaw mode: zero third-party deps, hand-written RFC6455 WebSoc…  
   标签：a2a / deepseek-harness / dsh / dsh-plugin / openclaw
-- [dsh-xray](https://github.com/unStone/dsh-xray) — X-ray for DeepSeek Harness plugins: declared capabilities vs actual behavior. Registry + static scanner + badges.  
-  标签：agent-security / ai-agents / ai-security / capability-analysis / cordis
 - [dsh-zcode-memory](https://github.com/sssdex/dsh-zcode-memory) — ZCode/WorkBuddy file-memory bridge for DeepSeek Harness: index injection, memory_read/recall, save/update/delete, reindex (zero-dependency DSH plugin)  
   标签：deepseek-harness / dsh / dsh-plugin / memory / workbuddy
 - [dsh-zh-yayan](https://github.com/ArthurZhu1992/dsh-zh-yayan) — 所思所言，皆成中文｜DSH 全体 agent 的中文推理与思考：起笔即中文，主 agent、子智能体、团队、后台任务一线到底。Chinese reasoning & thinking policy for DeepSeek Harness.  
