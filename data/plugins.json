@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:02:08.313Z",
+  "updatedAt": "2026-12-12T16:30:08.660Z",
   "items": [
     {
       "name": "dsh-go",
@@ -26357,19 +26357,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-host-router",
-      "desc": "dsh 外挂式网络路由插件:按域名勾选走本地代理(Clash 等),其余直连;内置嗅探,设置页勾选即生效。",
-      "url": "https://github.com/Yidien/dsh-host-router",
-      "category": "agent",
-      "tags": [
-        "插件"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "社区",
-      "hot": 27
-    },
-    {
       "name": "dsh-awesome-hud",
       "desc": "dsh侧边HUD面板，包含多个信息展示模块（可自定义是否展示），集成压缩上下文、查看git graph等功能。DSH side HUD panel, containing multiple information display modules (customizable whether to display), in",
       "url": "https://github.com/Ycet/dsh-awesome-hud",
@@ -31586,22 +31573,6 @@
       "hot": 28
     },
     {
-      "name": "ClashTUNWithDSH",
-      "desc": "Enable DeepSeek Harness to use web_fetch normally under Clash TUN (fake-ip) mode",
-      "url": "https://github.com/ffdnm/ClashTUNWithDSH",
-      "category": "ui",
-      "tags": [
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "deepseek-harness-plugins",
-        "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
-      "hot": 28
-    },
-    {
       "name": "dsh-web-desktop",
       "desc": "Electron launcher for DeepSeek Harness Web profiles / DeepSeek Harness Web Profile 的 Electron 桌面启动器",
       "url": "https://github.com/ningbonb/dsh-web-desktop",
@@ -32409,22 +32380,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
       "tool": "Agent",
-      "hot": 28
-    },
-    {
-      "name": "dsh-clash-proxy",
-      "desc": "Route DeepSeek Harness's outbound network through Clash — LLM, web search/fetch and shell commands all use your local Clash proxy.",
-      "url": "https://github.com/Lunatic029/dsh-clash-proxy",
-      "category": "browser",
-      "tags": [
-        "agent",
-        "clash",
-        "deepseek-harness",
-        "dsh"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
       "hot": 28
     },
     {
@@ -43543,24 +43498,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-plugin-proxy-env",
-      "desc": "DSH plugin: inject proxy environment variables at startup and self-check the whole proxy chain",
-      "url": "https://github.com/looeton/dsh-plugin-proxy-env",
-      "category": "devops",
-      "tags": [
-        "clash",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh",
-        "dsh-plugin",
-        "https-proxy"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
       "name": "dsh-task-notify",
       "desc": "DeepSeekHarness任务完成时进行消息推送提醒（微信+Windows通知）",
       "url": "https://github.com/V-Reason/dsh-task-notify",
@@ -46564,24 +46501,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-session-buddy",
-      "desc": "DeepSeek Harness 插件：回复/提问/审批三类会话通知（系统原生 toast）+ 会话内梯子目录导航。DeepSeek Harness plugin: session notifications (reply/ask/approval) with native OS toasts + an in-conversation ladder outline.",
-      "url": "https://github.com/Shrbuz/dsh-session-buddy",
-      "category": "collab",
-      "tags": [
-        "conversation-enhancement",
-        "cordis",
-        "cordis-plugin",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
-      "hot": 27
-    },
-    {
       "name": "dsh-cost-meter",
       "desc": "Session spend for the DSH Web client: a stats-line pill that prices the durable tokenUsage projection with user-configured per-bucket unit prices.",
       "url": "https://github.com/Nanako660/dsh-cost-meter",
@@ -46795,24 +46714,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
       "tool": "集成",
-      "hot": 27
-    },
-    {
-      "name": "dsh-theme-cutout-clash",
-      "desc": "EN: Neo-brutalist and pop-art themes with calm reading surfaces for DSH Web. 中文：面向 DSH Web、兼顾安静阅读表面的新粗野主义与波普艺术主题。",
-      "url": "https://github.com/YrracOwl/dsh-theme-cutout-clash",
-      "category": "vision",
-      "tags": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "dsh-plugins",
-        "dsh-theme",
-        "dsh-web",
-        "neo-brutalism"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
-      "tool": "视觉",
       "hot": 27
     },
     {
@@ -60632,20 +60533,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-proxy-router",
-      "desc": "DSH plugin: local routing proxy with a Web settings page — only blocked domains use the upstream proxy, everything else goes direct. 上游地址等参数在设置页里改，热生效。",
-      "url": "https://github.com/yangzhe1991/dsh-proxy-router",
-      "category": "devops",
-      "tags": [
-        "dsh-plugin",
-        "gfw"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
-      "hot": 27
-    },
-    {
       "name": "dsh-autoresearch",
       "desc": "Durable auto-research experiment loop for DeepSeek Harness, with create / run / monitor in the official Web GUI.",
       "url": "https://github.com/aa2246740/dsh-autoresearch",
@@ -69499,23 +69386,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
       "tool": "安全",
-      "hot": 27
-    },
-    {
-      "name": "dsh-web-fetch-allowlist",
-      "desc": "DSH 网页抓取白名单插件：复用官方传输链路，仅对可配置 CIDR（如 Clash fake-ip 段）放行，其余 SSRF 校验全部保留。纯 JS，无需构建。",
-      "url": "https://github.com/xfqz86/dsh-web-fetch-allowlist",
-      "category": "browser",
-      "tags": [
-        "clash",
-        "deepseek-harness",
-        "dsh-plugin",
-        "fake-ip",
-        "ssrf"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
       "hot": 27
     },
     {
@@ -85363,24 +85233,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-plugins",
-      "desc": "dsh 插件集：一组社区维护的 DeepSeek Harness 组合包 —— 回合提醒 / 抓取兼容 fake-ip 代理 / Chrome DevTools MCP",
-      "url": "https://github.com/Jedeiah/dsh-plugins",
-      "category": "browser",
-      "tags": [
-        "ai-agents",
-        "chrome-devtools",
-        "clash",
-        "cordis",
-        "deepseek",
-        "deepseek-harness"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
-      "tool": "Agent",
-      "hot": 27
-    },
-    {
       "name": "dsh-tidy-display",
       "desc": "整洁显示 Tidy Display — reading view + message rail for DeepSeek Harness 0.1.7, merged from dsh-better-display × dsh-tidychat",
       "url": "https://github.com/drscrewdriver/dsh-tidy-display",
@@ -87268,24 +87120,6 @@
       "category": "collab",
       "tags": [
         "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
-      "name": "dsh-network-config",
-      "desc": "Proxy settings for DeepSeek Harness — follow the system proxy, direct, or custom.",
-      "url": "https://github.com/johnsonpanq-ctrl/dsh-network-config",
-      "category": "devops",
-      "tags": [
-        "bypass",
-        "clash",
-        "deepseek-harness",
-        "dsh-plugin",
-        "http-proxy",
-        "network"
       ],
       "icon": "",
       "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
@@ -94898,24 +94732,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-chatgpt-subscription",
-      "desc": "DSH 插件：ChatGPT 订阅登录、主 Agent 模型选择与直连/Clash 网络设置",
-      "url": "https://github.com/BaoBao1996121/dsh-chatgpt-subscription",
-      "category": "agent",
-      "tags": [
-        "chatgpt",
-        "clash",
-        "codex",
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
-      "tool": "Agent",
-      "hot": 27
-    },
-    {
       "name": "dsh-project-summary",
       "desc": "Compact floating Git project summary for DeepSeek Harness: branch, changes, commits and GitHub PR. Follows DSH themes and conversation bounds.",
       "url": "https://github.com/callqh/dsh-project-summary",
@@ -98217,24 +98033,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-proxy-auto",
-      "desc": "让 DeepSeek Harness 自动跟随本机代理（开关代理免重启），并提供能翻墙抓页面的 proxy_fetch 工具",
-      "url": "https://github.com/cijiezhi/dsh-proxy-auto",
-      "category": "devops",
-      "tags": [
-        "clash",
-        "deepseek-harness",
-        "dsh-plugin",
-        "http-proxy",
-        "network",
-        "nodejs"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
       "name": "dsh-bite",
       "desc": "DeepSeek Harness 插件：咬钩 —— 钉住的关键回合（提问+回复打包）在上下文压缩后自动找回重注入，压缩也带不走；Web UI 钉子按钮 + 肥鱼掠食动画 | Pin your turns; survive compaction",
       "url": "https://github.com/wobenshiwomu/dsh-bite",
@@ -101127,24 +100925,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-downloader",
-      "desc": "DeepSeek Harness 下载代理插件：模型下载境外文件时自动走插件自带的代理内核（订阅自包含，不依赖本机 Clash），境内直连，带 sha256 / 大小上限 / 停滞检测与「设置 -> 下载代理」管理面板。",
-      "url": "https://github.com/having5548/dsh-downloader",
-      "category": "devops",
-      "tags": [
-        "clash",
-        "deepseek-harness",
-        "download",
-        "dsh-plugin",
-        "proxy",
-        "smart-routing"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
       "name": "dsh-find-file",
       "desc": "Permission-wall-immune file search for DeepSeek Harness (DSH): the find_file agent tool skips unreadable directories, reports them with errno, and never lets a failed walk pose as an empty result.",
       "url": "https://github.com/Ronniealgo/dsh-find-file",
@@ -101848,24 +101628,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       "tool": "Web UI",
-      "hot": 27
-    },
-    {
-      "name": "dsh-net-switch",
-      "desc": "Runtime network switch for DeepSeek Harness: flip Harness's own outbound traffic between a local Clash Verge proxy and direct/LAN without restarting, driven from a top-right status pill, the network_…",
-      "url": "https://github.com/B1aZerr/dsh-net-switch",
-      "category": "devops",
-      "tags": [
-        "clash",
-        "cordis",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "proxy"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
-      "tool": "Agent",
       "hot": 27
     },
     {
@@ -114285,19 +114047,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       "tool": "Web UI",
-      "hot": 27
-    },
-    {
-      "name": "dsh-plugin-dshm",
-      "desc": "DSHM plugin for DeepSeek Harness: pair your iPhone or iPad over LAN or your own VPN",
-      "url": "https://github.com/JeremyCruzFang/dsh-plugin-dshm",
-      "category": "agent",
-      "tags": [
-        "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
       "hot": 27
     },
     {
@@ -126984,24 +126733,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-proxy-embedded",
-      "desc": "DSH plugin with an embedded mihomo core: paste a subscription link, the plugin starts the proxy and routes DSH outbound traffic through it.",
-      "url": "https://github.com/mm24trg2gy-star/dsh-proxy-embedded",
-      "category": "devops",
-      "tags": [
-        "clash",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "mihomo",
-        "proxy"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
-      "hot": 27
-    },
-    {
       "name": "dsh-deepseek-web-free",
       "desc": "将 DeepSeek 网页端模型、对话历史无缝接入 DeepSeek Harness",
       "url": "https://github.com/loyalchiiina/dsh-deepseek-web-free",
@@ -132827,24 +132558,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-ustc-iwan",
-      "desc": "词元工坊（DSH）插件：访问 USTC 模型与校内站点时走 ustc-iwan，其余流量保持原样，与 Clash TUN / WireGuard / Panabit iWAN 共存。",
-      "url": "https://github.com/cloudbywu/dsh-ustc-iwan",
-      "category": "devops",
-      "tags": [
-        "dsh",
-        "dsh-plugin",
-        "iwan",
-        "proxy",
-        "split-tunnel",
-        "tokenworks"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
       "name": "dsh-session-manager",
       "desc": "DeepSeek Harness 插件：单个会话删除、锁定保护、回收站缓冲与恢复",
       "url": "https://github.com/psyduck25/dsh-session-manager",
@@ -134008,19 +133721,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #141e30 0%, #243b55 100%)",
       "tool": "趣味",
-      "hot": 27
-    },
-    {
-      "name": "dsh-tunnel",
-      "desc": "DSH 外网连接插件（安全加固版）：基于本地 mihomo 内核的 Harness 进程级出站代理，含 SSRF 防护、内核 SHA256 校验、订阅凭据脱敏与证书校验风险提示。",
-      "url": "https://github.com/luchiwanzi/dsh-tunnel",
-      "category": "security",
-      "tags": [
-        "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
       "hot": 27
     },
     {
@@ -139856,24 +139556,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
       "tool": "集成",
-      "hot": 27
-    },
-    {
-      "name": "dsh-pku-cluster",
-      "desc": "DeepSeek Harness plugin for the PKU Weiming Teaching-2 cluster: sidebar login (password + OTP), multiplexed SSH, and a built-in relay so WSL can reach the cluster through the Windows VPN.",
-      "url": "https://github.com/KonataRings/dsh-pku-cluster",
-      "category": "devtools",
-      "tags": [
-        "cluster",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "hpc",
-        "otp"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
       "hot": 27
     },
     {
@@ -147640,20 +147322,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #614385 0%, #516395 100%)",
       "tool": "视觉",
-      "hot": 27
-    },
-    {
-      "name": "dsh-termux-adb-clashMeta",
-      "desc": "Enable the web version of DeepSeek Harness in the Termux environment to directly control the Clash Meta service on an Android system via ADB commands. 让termux环境中的deepseek harness网页版能够直接通过adb命令操作安卓系统中…",
-      "url": "https://github.com/Annaabdullayeva/dsh-termux-adb-clashMeta",
-      "category": "browser",
-      "tags": [
-        "dsh-plugin",
-        "termux"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
       "hot": 27
     },
     {
@@ -160167,24 +159835,6 @@
         "deepseek-harness",
         "dsh-plugin",
         "gemini"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
-      "tool": "Agent",
-      "hot": 27
-    },
-    {
-      "name": "dsh-phone-remote",
-      "desc": "让 DeepSeek Harness 在手机上用：密码网关 + Cloudflare 隧道 + 自启动，免 App 免 VPN | Use DeepSeek Harness from any phone: password gate + Cloudflare tunnel + auto-start — no app, no VPN",
-      "url": "https://github.com/Junfei-Z/dsh-phone-remote",
-      "category": "devops",
-      "tags": [
-        "ai-agent",
-        "cloudflare-tunnel",
-        "deepseek",
-        "deepseek-harness",
-        "dsh-plugin",
-        "iphone"
       ],
       "icon": "",
       "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
@@ -174007,23 +173657,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-kimi-bridge",
-      "desc": "Kimi as a second brain for DeepSeek Harness: chat with Moonshot from any session, fetch pages through the local VPN proxy, and keep the DSH + Kimi wallet total on one page.",
-      "url": "https://github.com/ysun6203-hash/dsh-kimi-bridge",
-      "category": "browser",
-      "tags": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "kimi",
-        "moonshot",
-        "proxy"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
-      "tool": "记忆",
-      "hot": 27
-    },
-    {
       "name": "dsh-plugin-solarized-eyecare",
       "desc": "Solarized eye-care theme for DeepSeek Harness (Desktop app and Web GUI): higher-contrast light/dark palette.",
       "url": "https://github.com/lijiawei255/dsh-plugin-solarized-eyecare",
@@ -182888,19 +182521,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-vpn-proxy",
-      "desc": "Route DeepSeek Harness network traffic through your VPN's local HTTP proxy automatically, with direct-connect fallback (Windows & macOS).",
-      "url": "https://github.com/AeolusJack/dsh-vpn-proxy",
-      "category": "devops",
-      "tags": [
-        "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
       "name": "dsh-workspace-browser",
       "desc": "Folder browsing for the DeepSeek Harness workspace sidebar",
       "url": "https://github.com/tm5452/dsh-workspace-browser",
@@ -184232,24 +183852,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
       "tool": "Agent",
-      "hot": 27
-    },
-    {
-      "name": "dsh-net-hub",
-      "desc": "Cross-platform network X-Ray, live port radar, multi-line local port sharer, AI TTFT lab, dev-tool proxy sync, and live Mihomo/Clash cockpit for DeepSeek Harness.",
-      "url": "https://github.com/yangdw2024/dsh-net-hub",
-      "category": "workflow",
-      "tags": [
-        "caddy",
-        "cloudflared",
-        "cordis-plugin",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
       "hot": 27
     },
     {
@@ -189098,24 +188700,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
       "tool": "集成",
-      "hot": 27
-    },
-    {
-      "name": "dsh-clash-online",
-      "desc": "Clash / Mihomo proxy console for DeepSeek Harness - routes both the harness (Node/undici) and its built-in browser (Chromium) through your proxy.",
-      "url": "https://github.com/king78big/dsh-clash-online",
-      "category": "browser",
-      "tags": [
-        "clash",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "mihomo",
-        "proxy"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
       "hot": 27
     },
     {
@@ -196999,24 +196583,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-tizi-switch",
-      "desc": "梯子开关 — 在 DeepSeek Harness 运行中随时切换出网代理，不重启、不改系统代理。Runtime proxy switch for DeepSeek Harness.",
-      "url": "https://github.com/bzyyyy-china/dsh-tizi-switch",
-      "category": "devops",
-      "tags": [
-        "clash",
-        "deepseek",
-        "deepseek-harness",
-        "dsh-plugin",
-        "http-proxy",
-        "network"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
       "name": "dsh-doubao-memory",
       "desc": "人格记忆系统：双层记忆（SQLite 事实记忆 + wiki 人格抽象）+ 工具式按需召回 + Wiki 四相 + 末那识 + 主动搭讪 + 每轮住相。DSH 插件，机制与人格数据分离。",
       "url": "https://github.com/ddt2501/dsh-doubao-memory",
@@ -197934,22 +197500,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-vpn-watchdog",
-      "desc": "DSH 侧栏面板：把 proxy-watchdog（Windows / macOS）的启动、停止、查流量、恢复网络、带代理运行、提交推送搬到 GUI。0 token，纯本地。",
-      "url": "https://github.com/31guzhou/dsh-vpn-watchdog",
-      "category": "devops",
-      "tags": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "macos",
-        "proxy-watchdog"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
-      "hot": 27
-    },
-    {
       "name": "dsh-mobile-wechat",
       "desc": "DSH 手机端界面：会话列表、聊天页、任务组、技能、用量、我——只在手机窄屏生效，PC 端保持原样。",
       "url": "https://github.com/jamesZrc/dsh-mobile-wechat",
@@ -198506,24 +198056,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
       "tool": "Web UI",
-      "hot": 27
-    },
-    {
-      "name": "dsh-clash-sentinel",
-      "desc": "零依赖 DeepSeek Harness 代理节点体检与智能选路插件：一键实测 Clash / Clash Verge / Mihomo 延迟抖动、IPPure 纯净度与 Claude / OpenAI / Gemini 防降智连通性，支持零打断隔离探测、滞回防抖与自动回滚 | Zero-dep DSH plugin for Clash/Mihomo node evaluation & smar…",
-      "url": "https://github.com/U-first/dsh-clash-sentinel",
-      "category": "agent",
-      "tags": [
-        "ai-agents",
-        "anti-degradation",
-        "clash",
-        "clash-verge",
-        "claude",
-        "deepseek-harness"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #11998e 0%, #38ef7d 100%)",
-      "tool": "Agent",
       "hot": 27
     },
     {
@@ -206702,24 +206234,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-easyconnect-manager",
-      "desc": "一个用于管理本机深信服 EasyConnect VPN 的 DeepSeek Harness 插件。",
-      "url": "https://github.com/911638091/dsh-easyconnect-manager",
-      "category": "agent",
-      "tags": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "easyconnect",
-        "sangfor",
-        "vpn",
-        "windows"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
       "name": "dsh-work-gate",
       "desc": "DSH plugin: veto construction when the agent is doing a whole task itself instead of delegating.",
       "url": "https://github.com/MUzyx/dsh-work-gate",
@@ -211718,24 +211232,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #654ea3 0%, #eaafc8 100%)",
       "tool": "记忆",
-      "hot": 27
-    },
-    {
-      "name": "fusion-companion",
-      "desc": "融合 12 个 DSH / AstrBot / QQ 陪伴插件为一套内核，出 DSH、AstrBot、NapCat、SnowLuma、iOS 五端；含跨端状态服务。 Fuse 12 companion plugins into one kernel with five hosts and a VPN-friendly shared state service.",
-      "url": "https://github.com/feiyu-whale-05/fusion-companion",
-      "category": "collab",
-      "tags": [
-        "ai-companion",
-        "astrbot",
-        "companion",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #141e30 0%, #243b55 100%)",
-      "tool": "趣味",
       "hot": 27
     },
     {
