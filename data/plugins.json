@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:26:59.642Z",
+  "updatedAt": "2026-12-12T15:02:08.313Z",
   "items": [
     {
       "name": "dsh-go",
@@ -169733,22 +169733,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-connect-mimodesktop",
-      "desc": "把小米 MiMo 桌面 App 的订阅模型接进 DeepSeek Harness —— 复用桌面端登录态，无需 API Key，无常驻进程",
-      "url": "https://github.com/AURORA-bad/dsh-connect-mimodesktop",
-      "category": "devtools",
-      "tags": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "llm-provider",
-        "mimo"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
-      "hot": 27
-    },
-    {
       "name": "jing-chan-os",
       "desc": "小鲸同学 (JingChanOS) — DeepSeek Harness (DSH) AI 伴侣与随身虚拟手机插件 (dsh-plugin-jphone)：Q版桌宠、免提语音电话、小鲸专注、Panime动态壁纸、AI日记、去中心化创意工坊与Android远控 | AI Companion & Virtual Phone for DeepSeek Harness",
       "url": "https://github.com/easychen/jing-chan-os",
@@ -175343,21 +175327,6 @@
       "icon": "",
       "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
       "tool": "集成",
-      "hot": 27
-    },
-    {
-      "name": "dsh-magpie",
-      "desc": "DSH plugin: embeds the official Magpie Web GUI in the sidebar and registers Magpie gateway models into the DSH model picker, with manual SHA256-verified install, GitHub mirror config and one-click un…",
-      "url": "https://github.com/MuChen969/dsh-magpie",
-      "category": "collab",
-      "tags": [
-        "deepseek-harness",
-        "dsh-plugin",
-        "magpie"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
       "hot": 27
     },
     {
@@ -208437,24 +208406,6 @@
       "hot": 27
     },
     {
-      "name": "dsh-plugin-fft-bundle",
-      "desc": "DeepSeek Harness 金融工作台：FTShare 数据源、K 线、出图与 A 股/商品期货模拟盘（FTShare data, K-line, stock & futures paper trading, readiness check）",
-      "url": "https://github.com/FtShare-Lab/dsh-plugin-fft-bundle",
-      "category": "business",
-      "tags": [
-        "a-share",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-plugins",
-        "finance"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
-      "tool": "集成",
-      "hot": 27
-    },
-    {
       "name": "dsh-consultant",
       "desc": "Second-opinion consultant for DeepSeek Harness: an independent advisor model reviews plans, drafts and conclusions before the agent commits.",
       "url": "https://github.com/jjff123/dsh-consultant",
@@ -214646,24 +214597,6 @@
       "bg": "linear-gradient(135deg, #232526 0%, #414345 100%)",
       "tool": "集成",
       "hot": 27
-    },
-    {
-      "name": "dsh_kline",
-      "desc": "面向 DeepSeek Harness 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。",
-      "url": "https://github.com/FtShare-Lab/dsh_kline",
-      "category": "search",
-      "tags": [
-        "awesome-deepseek-harness",
-        "awesome-dsh-plugin",
-        "codex",
-        "codex-desktop",
-        "codex-github",
-        "codex-plugin"
-      ],
-      "icon": "",
-      "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-      "tool": "Web UI",
-      "hot": 31
     },
     {
       "name": "turn-chime-mac",

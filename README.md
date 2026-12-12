@@ -1,7 +1,7 @@
 # DeepSeek Harness 插件库
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Items](https://img.shields.io/badge/items-13673-2563eb)](https://soycodetrail.github.io/deepseek-harness-plugins/)
+[![Items](https://img.shields.io/badge/items-13669-2563eb)](https://soycodetrail.github.io/deepseek-harness-plugins/)
 [![Categories](https://img.shields.io/badge/categories-18-059669)](#内容导航)
 [![Live Showcase](https://img.shields.io/badge/Live-GitHub%20Pages-0ea5e9)](https://soycodetrail.github.io/deepseek-harness-plugins/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-16a34a)](CONTRIBUTING.md)
@@ -14,7 +14,7 @@
 >
 > **关注我们**：小红书「豆奶与程序猫」 · 微信 `beancode2665` · [B站](https://search.bilibili.com/upuser?keyword=%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB) · [抖音](https://www.douyin.com/search/%E8%B1%86%E5%A5%B6%E4%B8%8E%E7%A8%8B%E5%BA%8F%E7%8C%AB?type=user) · [GitHub @soycodetrail](https://github.com/soycodetrail)
 >
-> 最近同步：`2026-12-12 11:26:59 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
+> 最近同步：`2026-12-12 15:02:08 UTC`（由脚本自动同步自 豆码涌现学习站（BeanCode Emergence））
 
 ## 系列展示站（豆码涌现学习站（BeanCode Emergence） · 更多精选内容）
 
@@ -24,25 +24,25 @@
 
 <a id="内容导航" name="内容导航"></a>
 
-## 内容导航（13673 个精选条目 / 18 个分类）
+## 内容导航（13669 个精选条目 / 18 个分类）
 
 > 各分类内部按热度优先、同热度按名称排序；点击任意分类即可跳转，也可在[在线卡片站](https://soycodetrail.github.io/deepseek-harness-plugins/)中按关键字与标签即时筛选。
 
 - [核心引擎](#cat-核心引擎)（290）
 - [Agent 与多智能体](#cat-agent-与多智能体)（1687）
 - [工作流与自动化](#cat-工作流与自动化)（617）
-- [开发者工具与代码](#cat-开发者工具与代码)（2422）
+- [开发者工具与代码](#cat-开发者工具与代码)（2421）
 - [数据库与存储](#cat-数据库与存储)（194）
 - [网页抓取与浏览器](#cat-网页抓取与浏览器)（786）
-- [搜索与资讯](#cat-搜索与资讯)（731）
+- [搜索与资讯](#cat-搜索与资讯)（730）
 - [记忆与知识库（RAG）](#cat-记忆与知识库-rag)（495）
 - [文档与办公效率](#cat-文档与办公效率)（932）
-- [通讯与协作](#cat-通讯与协作)（1091）
+- [通讯与协作](#cat-通讯与协作)（1090）
 - [UI 组件与界面](#cat-ui-组件与界面)（1626）
 - [主题、布局与动效](#cat-主题-布局与动效)（506）
 - [图像与视觉生成](#cat-图像与视觉生成)（460）
 - [音视频与语音](#cat-音视频与语音)（332）
-- [金融、商业与数据](#cat-金融-商业与数据)（61）
+- [金融、商业与数据](#cat-金融-商业与数据)（60）
 - [安全与权限审计](#cat-安全与权限审计)（535）
 - [监控、日志与运维](#cat-监控-日志与运维)（686）
 - [趣味、游戏与社区](#cat-趣味-游戏与社区)（222）
@@ -5254,7 +5254,7 @@
 
 <a id="cat-开发者工具与代码" name="cat-开发者工具与代码"></a>
 
-### 开发者工具与代码（2422）
+### 开发者工具与代码（2421）
 
 - [petdex](https://github.com/crafter-station/petdex) — 面向 Codex、Claude Code、DeepSeek Harness、Hermes、OpenCode、Gemini CLI 等的动态桌宠公开画廊。  
   标签：桌宠 / 画廊 / 动画
@@ -6734,8 +6734,6 @@
   标签：dsh-plugin
 - [dsh-connect-cursor](https://github.com/greatyao/dsh-connect-cursor) — 把本机已登录的 Cursor 模型接入 DeepSeek Harness：原生 LlmAdapter 直连 agent.v1.AgentService/Run 双向流  
   标签：cursor / deepseek-harness / dsh-plugin / llm
-- [dsh-connect-mimodesktop](https://github.com/AURORA-bad/dsh-connect-mimodesktop) — 把小米 MiMo 桌面 App 的订阅模型接进 DeepSeek Harness —— 复用桌面端登录态，无需 API Key，无常驻进程  
-  标签：deepseek-harness / dsh-plugin / llm-provider / mimo
 - [dsh-connect-MIMOdesktop](https://github.com/AURORA-bad/dsh-connect-MIMOdesktop) — 把小米 MiMo 桌面 App 的订阅模型接进 DeepSeek Harness —— 复用桌面端登录态，无需 API Key，无常驻进程  
   标签：deepseek-harness / dsh-plugin / llm-provider / mimo
 - [dsh-connect-minimaxcode](https://github.com/JeffTsuiCUG/dsh-connect-minimaxcode) — Bring MiniMax Code desktop app models into DeepSeek Harness (DSH). Unofficial, MIT.  
@@ -12073,7 +12071,7 @@
 
 <a id="cat-搜索与资讯" name="cat-搜索与资讯"></a>
 
-### 搜索与资讯（731）
+### 搜索与资讯（730）
 
 - [treg](https://github.com/superdesigndev/treg) — 给 Agent 的工具目录：按「要做的事」检索约 2600 个外部接口。  
   标签：目录 / 检索
@@ -12113,8 +12111,6 @@
   标签：dsh-plugin
 - [dsh_kline](https://github.com/FTShare-Lab/dsh_kline) — 面向 DeepSeek Harness 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。  
   标签：awesome-deepseek-harness / awesome-dsh-plugin / deepseek-harness / deepseek-harness-plugin / deepseek-harness-plugin-dev
-- [dsh_kline](https://github.com/FtShare-Lab/dsh_kline) — 面向 DeepSeek Harness 的交互式 K 线分析插件，支持多市场行情、技术指标、支撑压力位、新闻与基本面分析，并在原生侧栏中直接展示。  
-  标签：awesome-deepseek-harness / awesome-dsh-plugin / codex / codex-desktop / codex-github
 - [dsh-a2ui](https://github.com/ChimeSky/dsh-a2ui) — Generative UI for DeepSeek Harness: renders Google A2UI 1.0 surfaces inside the conversation with an agent -> UI -> agent interaction loop.  
   标签：a2ui / agent-ui / deepseek-harness / dsh / dsh-plugin
 - [dsh-agy](https://github.com/chaos-03x/dsh-agy) — Google Antigravity (agy) OAuth auth + model access plugin for DeepSeek Harness: multi-account pool, 429 rotation, device fingerprinting, CLI and web login.  
@@ -16404,7 +16400,7 @@
 
 <a id="cat-通讯与协作" name="cat-通讯与协作"></a>
 
-### 通讯与协作（1091）
+### 通讯与协作（1090）
 
 - [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) — Enterprise-grade, local-first Agent Workbench for people and agent teams. A unified multi-engine workspace for Codex Harness, DeepSeek Harness, and OpenCode, with unified plugins and Skills, multi-agent projects and tasks, and editable code, documents, presentations, design, and video.  
   标签：Enterprise-grade / local-first / Agent 与自动化
@@ -17474,8 +17470,6 @@
   标签：目录 / 工作流
 - [dsh-maestro-remote](https://github.com/ddtcorex/dsh-maestro-remote) — Remote access for DeepSeek Harness via cloudflared tunnel + proxy, with PIN auth and Telegram notifications.  
   标签：插件
-- [dsh-magpie](https://github.com/MuChen969/dsh-magpie) — DSH plugin: embeds the official Magpie Web GUI in the sidebar and registers Magpie gateway models into the DSH model picker, with manual SHA256-verified install, GitHub mirror config and one-click un…  
-  标签：deepseek-harness / dsh-plugin / magpie
 - [DSH-Magpie](https://github.com/MuChen969/DSH-Magpie) — DSH (DeepSeek Harness) plugin: embed the official Magpie Web GUI in the sidebar, with manual install, permanent GitHub mirror, in-DSH duplicate detection, gateway model registration and clean one-cli…  
   标签：deepseek-harness / dsh-plugin / magpie
 - [dsh-manimgx](https://github.com/sanguinedab/dsh-manimgx) — DeepSeek Harness bundle for ManimGX: a scene-authoring best-practices skill plus inline video preview of rendered MP4s in chat.  
@@ -24459,7 +24453,7 @@
 
 <a id="cat-金融-商业与数据" name="cat-金融-商业与数据"></a>
 
-### 金融、商业与数据（61）
+### 金融、商业与数据（60）
 
 - [dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop) — The most comprehensive DeepSeek Harness plugin market — refreshed daily, sourced across the Internet, reviewed before publishing.  
   标签：agent / deepseek / deepseek-harness / deepseek-harness-plugin / dsh
@@ -24528,8 +24522,6 @@
 - [dsh-peak-pricing-warning](https://github.com/Imnotndesh/dsh-peak-pricing-warning) — DeepSeek Harness plugins: peak/off-peak pricing warning with live countdown, plus a session cost estimator priced from real DeepSeek billing buckets and published rates.  
   标签：deepseek / deepseek-harness / dsh-plugin
 - [dsh-plugin-fft-bundle](https://github.com/FTShare-Lab/dsh-plugin-fft-bundle) — DeepSeek Harness 金融工作台：FTShare 数据源、K 线、出图与 A 股/商品期货模拟盘（FTShare data, K-line, stock & futures paper trading, readiness check）  
-  标签：a-share / deepseek-harness / dsh / dsh-plugin / dsh-plugins
-- [dsh-plugin-fft-bundle](https://github.com/FtShare-Lab/dsh-plugin-fft-bundle) — DeepSeek Harness 金融工作台：FTShare 数据源、K 线、出图与 A 股/商品期货模拟盘（FTShare data, K-line, stock & futures paper trading, readiness check）  
   标签：a-share / deepseek-harness / dsh / dsh-plugin / dsh-plugins
 - [dsh-plugin-local-prompt-bridge](https://github.com/tianyiming1/dsh-plugin-local-prompt-bridge) — Stock-safe DSH community plugin: local tokenize pressure + overflow to CONTEXT_WINDOW_EXCEEDED compact-retry  
   标签：compaction / deepseek-harness / dsh-plugin / llama-cpp
